@@ -1,0 +1,39 @@
+2026-01-13 19:34:25,896 - INFO - HEALTHCARE ACCESS GAP ANALYSIS PIPELINE
+2026-01-13 19:34:25,897 - INFO - Start time: 2026-01-13 19:34:25
+
+2026-01-13 19:34:25,897 - INFO - Checking project structure...
+2026-01-13 19:34:25,897 - INFO - ✓ Found: eurostat_demographics.csv
+2026-01-13 19:34:25,898 - INFO - ✓ Found: eurostat_hospital_beds.csv
+2026-01-13 19:34:25,898 - INFO - ✓ Found: eurostat_physicians.csv
+2026-01-13 19:34:25,898 - INFO - All dependencies checked successfully
+2026-01-13 19:34:25,898 - INFO - Creating output directories...
+2026-01-13 19:34:25,899 - INFO - Created/verified: data/processed
+2026-01-13 19:34:25,899 - INFO - Created/verified: outputs/figures
+2026-01-13 19:34:25,899 - INFO - Created/verified: outputs/reports
+2026-01-13 19:34:25,899 - INFO - 
+Starting notebook execution...
+
+2026-01-13 19:34:25,899 - INFO - Step 1/4: 01_data_exploration.ipynb
+2026-01-13 19:34:25,899 - INFO - Executing: 01_data_exploration.ipynb
+2026-01-13 19:34:30,030 - INFO -  01_data_exploration.ipynb executed successfully
+2026-01-13 19:34:30,030 - INFO - 
+2026-01-13 19:34:30,030 - INFO - Step 2/4: 02_data_cleaning.ipynb
+2026-01-13 19:34:30,030 - INFO - Executing: 02_data_cleaning.ipynb
+2026-01-13 19:34:32,366 - INFO -  02_data_cleaning.ipynb executed successfully
+2026-01-13 19:34:32,366 - INFO - 
+2026-01-13 19:34:32,366 - INFO - Step 3/4: 03_feature_engineering.ipynb
+2026-01-13 19:34:32,366 - INFO - Executing: 03_feature_engineering.ipynb
+2026-01-13 19:34:34,646 - INFO -  03_feature_engineering.ipynb executed successfully
+2026-01-13 19:34:34,646 - INFO - 
+2026-01-13 19:34:34,646 - INFO - Step 4/4: 04_analysis_visualization.ipynb
+2026-01-13 19:34:34,646 - INFO - Executing: 04_analysis_visualization.ipynb
+2026-01-13 19:34:40,088 - INFO -  04_analysis_visualization.ipynb executed successfully
+2026-01-13 19:34:40,088 - INFO - 
+2026-01-13 19:34:40,089 - INFO - PIPELINE COMPLETED SUCCESSFULLY!
+2026-01-13 19:34:40,089 - INFO - End time: 2026-01-13 19:34:40
+2026-01-13 19:34:40,089 - INFO - Total duration: 14.19 seconds
+2026-01-13 19:34:40,089 - INFO - 
+Outputs saved in:
+2026-01-13 19:34:40,089 - INFO -   - data/processed/
+2026-01-13 19:34:40,089 - INFO -   - outputs/figures/
+2026-01-13 19:34:40,089 - INFO -   - outputs/reports/

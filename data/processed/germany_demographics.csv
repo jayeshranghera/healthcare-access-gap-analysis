@@ -1,0 +1,1825 @@
+geo,Year,Population
+"DE111:Stuttgart, Stadtkreis",2017,1256064
+"DE111:Stuttgart, Stadtkreis",2018,1265486
+"DE111:Stuttgart, Stadtkreis",2019,1269660
+"DE111:Stuttgart, Stadtkreis",2020,1271822
+DE112:Böblingen,2017,771776
+DE112:Böblingen,2018,779096
+DE112:Böblingen,2019,783280
+DE112:Böblingen,2020,785614
+DE113:Esslingen,2017,1057584
+DE113:Esslingen,2018,1064894
+DE113:Esslingen,2019,1067718
+DE113:Esslingen,2020,1070048
+DE114:Göppingen,2017,509236
+DE114:Göppingen,2018,512690
+DE114:Göppingen,2019,514506
+DE114:Göppingen,2020,516290
+DE115:Ludwigsburg,2017,1075804
+DE115:Ludwigsburg,2018,1085260
+DE115:Ludwigsburg,2019,1087968
+DE115:Ludwigsburg,2020,1090846
+DE116:Rems-Murr-Kreis,2017,845396
+DE116:Rems-Murr-Kreis,2018,849756
+DE116:Rems-Murr-Kreis,2019,852316
+DE116:Rems-Murr-Kreis,2020,854496
+"DE117:Heilbronn, Stadtkreis",2017,247542
+"DE117:Heilbronn, Stadtkreis",2018,250226
+"DE117:Heilbronn, Stadtkreis",2019,251920
+"DE117:Heilbronn, Stadtkreis",2020,253184
+"DE118:Heilbronn, Landkreis",2017,675142
+"DE118:Heilbronn, Landkreis",2018,681544
+"DE118:Heilbronn, Landkreis",2019,686136
+"DE118:Heilbronn, Landkreis",2020,688912
+DE119:Hohenlohekreis,2017,221378
+DE119:Hohenlohekreis,2018,222784
+DE119:Hohenlohekreis,2019,224020
+DE119:Hohenlohekreis,2020,225310
+DE11:Stuttgart,2017,8196556
+DE11:Stuttgart,2018,8253376
+DE11:Stuttgart,2019,8286836
+DE11:Stuttgart,2020,8308446
+DE11A:Schwäbisch Hall,2017,385916
+DE11A:Schwäbisch Hall,2018,388406
+DE11A:Schwäbisch Hall,2019,391722
+DE11A:Schwäbisch Hall,2020,393522
+DE11B:Main-Tauber-Kreis,2017,264548
+DE11B:Main-Tauber-Kreis,2018,264378
+DE11B:Main-Tauber-Kreis,2019,264642
+DE11B:Main-Tauber-Kreis,2020,264798
+DE11C:Heidenheim,2017,262996
+DE11C:Heidenheim,2018,264012
+DE11C:Heidenheim,2019,264944
+DE11C:Heidenheim,2020,265554
+DE11D:Ostalbkreis,2017,623174
+DE11D:Ostalbkreis,2018,624844
+DE11D:Ostalbkreis,2019,628004
+DE11D:Ostalbkreis,2020,628050
+"DE121:Baden-Baden, Stadtkreis",2017,108614
+"DE121:Baden-Baden, Stadtkreis",2018,109436
+"DE121:Baden-Baden, Stadtkreis",2019,110246
+"DE121:Baden-Baden, Stadtkreis",2020,110370
+"DE122:Karlsruhe, Stadtkreis",2017,619998
+"DE122:Karlsruhe, Stadtkreis",2018,623838
+"DE122:Karlsruhe, Stadtkreis",2019,626184
+"DE122:Karlsruhe, Stadtkreis",2020,624120
+"DE123:Karlsruhe, Landkreis",2017,880674
+"DE123:Karlsruhe, Landkreis",2018,885346
+"DE123:Karlsruhe, Landkreis",2019,888464
+"DE123:Karlsruhe, Landkreis",2020,890202
+DE124:Rastatt,2017,457814
+DE124:Rastatt,2018,460432
+DE124:Rastatt,2019,462036
+DE124:Rastatt,2020,462840
+"DE125:Heidelberg, Stadtkreis",2017,319828
+"DE125:Heidelberg, Stadtkreis",2018,321202
+"DE125:Heidelberg, Stadtkreis",2019,320710
+"DE125:Heidelberg, Stadtkreis",2020,322970
+"DE126:Mannheim, Stadtkreis",2017,609562
+"DE126:Mannheim, Stadtkreis",2018,615994
+"DE126:Mannheim, Stadtkreis",2019,618740
+"DE126:Mannheim, Stadtkreis",2020,621316
+DE127:Neckar-Odenwald-Kreis,2017,286556
+DE127:Neckar-Odenwald-Kreis,2018,286752
+DE127:Neckar-Odenwald-Kreis,2019,287070
+DE127:Neckar-Odenwald-Kreis,2020,287266
+DE128:Rhein-Neckar-Kreis,2017,1088800
+DE128:Rhein-Neckar-Kreis,2018,1093490
+DE128:Rhein-Neckar-Kreis,2019,1095250
+DE128:Rhein-Neckar-Kreis,2020,1096710
+"DE129:Pforzheim, Stadtkreis",2017,246986
+"DE129:Pforzheim, Stadtkreis",2018,248578
+"DE129:Pforzheim, Stadtkreis",2019,251084
+"DE129:Pforzheim, Stadtkreis",2020,251914
+DE12:Karlsruhe,2017,5558628
+DE12:Karlsruhe,2018,5591566
+DE12:Karlsruhe,2019,5610258
+DE12:Karlsruhe,2020,5621708
+DE12A:Calw,2017,311920
+DE12A:Calw,2018,314848
+DE12A:Calw,2019,316794
+DE12A:Calw,2020,318402
+DE12B:Enzkreis,2017,394492
+DE12B:Enzkreis,2018,396738
+DE12B:Enzkreis,2019,397810
+DE12B:Enzkreis,2020,399112
+DE12C:Freudenstadt,2017,233384
+DE12C:Freudenstadt,2018,234912
+DE12C:Freudenstadt,2019,235870
+DE12C:Freudenstadt,2020,236486
+"DE131:Freiburg im Breisgau, Stadtkreis",2017,455180
+"DE131:Freiburg im Breisgau, Stadtkreis",2018,459272
+"DE131:Freiburg im Breisgau, Stadtkreis",2019,460482
+"DE131:Freiburg im Breisgau, Stadtkreis",2020,462390
+DE132:Breisgau-Hochschwarzwald,2017,520832
+DE132:Breisgau-Hochschwarzwald,2018,524810
+DE132:Breisgau-Hochschwarzwald,2019,525590
+DE132:Breisgau-Hochschwarzwald,2020,527202
+DE133:Emmendingen,2017,326502
+DE133:Emmendingen,2018,329424
+DE133:Emmendingen,2019,330766
+DE133:Emmendingen,2020,332816
+DE134:Ortenaukreis,2017,846718
+DE134:Ortenaukreis,2018,851864
+DE134:Ortenaukreis,2019,858958
+DE134:Ortenaukreis,2020,861906
+DE135:Rottweil,2017,276654
+DE135:Rottweil,2018,277716
+DE135:Rottweil,2019,278910
+DE135:Rottweil,2020,279756
+DE136:Schwarzwald-Baar-Kreis,2017,420168
+DE136:Schwarzwald-Baar-Kreis,2018,422414
+DE136:Schwarzwald-Baar-Kreis,2019,424762
+DE136:Schwarzwald-Baar-Kreis,2020,425012
+DE137:Tuttlingen,2017,276238
+DE137:Tuttlingen,2018,278794
+DE137:Tuttlingen,2019,280304
+DE137:Tuttlingen,2020,281532
+DE138:Konstanz,2017,564382
+DE138:Konstanz,2018,568030
+DE138:Konstanz,2019,570650
+DE138:Konstanz,2020,572610
+DE139:Lörrach,2017,455090
+DE139:Lörrach,2018,456628
+DE139:Lörrach,2019,457278
+DE139:Lörrach,2020,457472
+DE13:Freiburg,2017,4479468
+DE13:Freiburg,2018,4509348
+DE13:Freiburg,2019,4528938
+DE13:Freiburg,2020,4542702
+DE13A:Waldshut,2017,337704
+DE13A:Waldshut,2018,340396
+DE13A:Waldshut,2019,341238
+DE13A:Waldshut,2020,342006
+DE141:Reutlingen,2017,568164
+DE141:Reutlingen,2018,571508
+DE141:Reutlingen,2019,573496
+DE141:Reutlingen,2020,574068
+"DE142:Tübingen, Landkreis",2017,449270
+"DE142:Tübingen, Landkreis",2018,451510
+"DE142:Tübingen, Landkreis",2019,454662
+"DE142:Tübingen, Landkreis",2020,457356
+DE143:Zollernalbkreis,2017,374802
+DE143:Zollernalbkreis,2018,376340
+DE143:Zollernalbkreis,2019,377870
+DE143:Zollernalbkreis,2020,378726
+"DE144:Ulm, Stadtkreis",2017,247906
+"DE144:Ulm, Stadtkreis",2018,251192
+"DE144:Ulm, Stadtkreis",2019,252658
+"DE144:Ulm, Stadtkreis",2020,253580
+DE145:Alb-Donau-Kreis,2017,386636
+DE145:Alb-Donau-Kreis,2018,389258
+DE145:Alb-Donau-Kreis,2019,392094
+DE145:Alb-Donau-Kreis,2020,394152
+DE146:Biberach,2017,392412
+DE146:Biberach,2018,396530
+DE146:Biberach,2019,399484
+DE146:Biberach,2020,402564
+DE147:Bodenseekreis,2017,426140
+DE147:Bodenseekreis,2018,429310
+DE147:Bodenseekreis,2019,432454
+DE147:Bodenseekreis,2020,434940
+DE148:Ravensburg,2017,563254
+DE148:Ravensburg,2018,566528
+DE148:Ravensburg,2019,568570
+DE148:Ravensburg,2020,570848
+DE149:Sigmaringen,2017,260550
+DE149:Sigmaringen,2018,260384
+DE149:Sigmaringen,2019,261746
+DE149:Sigmaringen,2020,261698
+DE14:Tübingen,2017,3669134
+DE14:Tübingen,2018,3692560
+DE14:Tübingen,2019,3713034
+DE14:Tübingen,2020,3727932
+DE1:Baden-Württemberg,2017,21903786
+DE1:Baden-Württemberg,2018,22046850
+DE1:Baden-Württemberg,2019,22139066
+DE1:Baden-Württemberg,2020,22200788
+"DE211:Ingolstadt, Kreisfreie Stadt",2017,267278
+"DE211:Ingolstadt, Kreisfreie Stadt",2018,270488
+"DE211:Ingolstadt, Kreisfreie Stadt",2019,273962
+"DE211:Ingolstadt, Kreisfreie Stadt",2020,274784
+"DE212:München, Kreisfreie Stadt",2017,2928602
+"DE212:München, Kreisfreie Stadt",2018,2912078
+"DE212:München, Kreisfreie Stadt",2019,2943016
+"DE212:München, Kreisfreie Stadt",2020,2968452
+"DE213:Rosenheim, Kreisfreie Stadt",2017,125344
+"DE213:Rosenheim, Kreisfreie Stadt",2018,126160
+"DE213:Rosenheim, Kreisfreie Stadt",2019,126648
+"DE213:Rosenheim, Kreisfreie Stadt",2020,127102
+DE214:Altötting,2017,218844
+DE214:Altötting,2018,220676
+DE214:Altötting,2019,222420
+DE214:Altötting,2020,223032
+DE215:Berchtesgadener Land,2017,208960
+DE215:Berchtesgadener Land,2018,210104
+DE215:Berchtesgadener Land,2019,211444
+DE215:Berchtesgadener Land,2020,211858
+DE216:Bad Tölz-Wolfratshausen,2017,251336
+DE216:Bad Tölz-Wolfratshausen,2018,253144
+DE216:Bad Tölz-Wolfratshausen,2019,254454
+DE216:Bad Tölz-Wolfratshausen,2020,255834
+DE217:Dachau,2017,301678
+DE217:Dachau,2018,305406
+DE217:Dachau,2019,307768
+DE217:Dachau,2020,309798
+DE218:Ebersberg,2017,278032
+DE218:Ebersberg,2018,281600
+DE218:Ebersberg,2019,284284
+DE218:Ebersberg,2020,287298
+DE219:Eichstätt,2017,261616
+DE219:Eichstätt,2018,263292
+DE219:Eichstätt,2019,264682
+DE219:Eichstätt,2020,265762
+DE21:Oberbayern,2017,9266646
+DE21:Oberbayern,2018,9299068
+DE21:Oberbayern,2019,9372326
+DE21:Oberbayern,2020,9421730
+DE21A:Erding,2017,270858
+DE21A:Erding,2018,273768
+DE21A:Erding,2019,275320
+DE21A:Erding,2020,276364
+DE21B:Freising,2017,351606
+DE21B:Freising,2018,355994
+DE21B:Freising,2019,358232
+DE21B:Freising,2020,360014
+DE21C:Fürstenfeldbruck,2017,433714
+DE21C:Fürstenfeldbruck,2018,435662
+DE21C:Fürstenfeldbruck,2019,438640
+DE21C:Fürstenfeldbruck,2020,438622
+DE21D:Garmisch-Partenkirchen,2017,175754
+DE21D:Garmisch-Partenkirchen,2018,176310
+DE21D:Garmisch-Partenkirchen,2019,176934
+DE21D:Garmisch-Partenkirchen,2020,176848
+DE21E:Landsberg am Lech,2017,237450
+DE21E:Landsberg am Lech,2018,238282
+DE21E:Landsberg am Lech,2019,240142
+DE21E:Landsberg am Lech,2020,240604
+DE21F:Miesbach,2017,197656
+DE21F:Miesbach,2018,198378
+DE21F:Miesbach,2019,199452
+DE21F:Miesbach,2020,200020
+DE21G:Mühldorf a. Inn,2017,226444
+DE21G:Mühldorf a. Inn,2018,228972
+DE21G:Mühldorf a. Inn,2019,230500
+DE21G:Mühldorf a. Inn,2020,231744
+"DE21H:München, Landkreis",2017,686810
+"DE21H:München, Landkreis",2018,692866
+"DE21H:München, Landkreis",2019,697742
+"DE21H:München, Landkreis",2020,700946
+DE21I:Neuburg-Schrobenhausen,2017,191518
+DE21I:Neuburg-Schrobenhausen,2018,192328
+DE21I:Neuburg-Schrobenhausen,2019,193360
+DE21I:Neuburg-Schrobenhausen,2020,194606
+DE21J:Pfaffenhofen a. d. Ilm,2017,250170
+DE21J:Pfaffenhofen a. d. Ilm,2018,252488
+DE21J:Pfaffenhofen a. d. Ilm,2019,254302
+DE21J:Pfaffenhofen a. d. Ilm,2020,256454
+"DE21K:Rosenheim, Landkreis",2017,514932
+"DE21K:Rosenheim, Landkreis",2018,518898
+"DE21K:Rosenheim, Landkreis",2019,521966
+"DE21K:Rosenheim, Landkreis",2020,522660
+DE21L:Starnberg,2017,269464
+DE21L:Starnberg,2018,271090
+DE21L:Starnberg,2019,272184
+DE21L:Starnberg,2020,273334
+DE21M:Traunstein,2017,350862
+DE21M:Traunstein,2018,352580
+DE21M:Traunstein,2019,354178
+DE21M:Traunstein,2020,354638
+DE21N:Weilheim-Schongau,2017,267718
+DE21N:Weilheim-Schongau,2018,268504
+DE21N:Weilheim-Schongau,2019,270696
+DE21N:Weilheim-Schongau,2020,270956
+"DE221:Landshut, Kreisfreie Stadt",2017,140050
+"DE221:Landshut, Kreisfreie Stadt",2018,142386
+"DE221:Landshut, Kreisfreie Stadt",2019,144808
+"DE221:Landshut, Kreisfreie Stadt",2020,146822
+"DE222:Passau, Kreisfreie Stadt",2017,102148
+"DE222:Passau, Kreisfreie Stadt",2018,103562
+"DE222:Passau, Kreisfreie Stadt",2019,104938
+"DE222:Passau, Kreisfreie Stadt",2020,105606
+"DE223:Straubing, Kreisfreie Stadt",2017,94284
+"DE223:Straubing, Kreisfreie Stadt",2018,95172
+"DE223:Straubing, Kreisfreie Stadt",2019,95588
+"DE223:Straubing, Kreisfreie Stadt",2020,95582
+DE224:Deggendorf,2017,235202
+DE224:Deggendorf,2018,237482
+DE224:Deggendorf,2019,238652
+DE224:Deggendorf,2020,238956
+DE225:Freyung-Grafenau,2017,156360
+DE225:Freyung-Grafenau,2018,156690
+DE225:Freyung-Grafenau,2019,156710
+DE225:Freyung-Grafenau,2020,156724
+DE226:Kelheim,2017,239938
+DE226:Kelheim,2018,242238
+DE226:Kelheim,2019,244516
+DE226:Kelheim,2020,246116
+"DE227:Landshut, Landkreis",2017,310884
+"DE227:Landshut, Landkreis",2018,314478
+"DE227:Landshut, Landkreis",2019,317396
+"DE227:Landshut, Landkreis",2020,319790
+"DE228:Passau, Landkreis",2017,377808
+"DE228:Passau, Landkreis",2018,381008
+"DE228:Passau, Landkreis",2019,384086
+"DE228:Passau, Landkreis",2020,385312
+DE229:Regen,2017,154374
+DE229:Regen,2018,154978
+DE229:Regen,2019,155312
+DE229:Regen,2020,154820
+DE22:Niederbayern,2017,2438794
+DE22:Niederbayern,2018,2460074
+DE22:Niederbayern,2019,2477056
+DE22:Niederbayern,2020,2488338
+DE22A:Rottal-Inn,2017,239234
+DE22A:Rottal-Inn,2018,240742
+DE22A:Rottal-Inn,2019,241318
+DE22A:Rottal-Inn,2020,243004
+DE22B:Straubing-Bogen,2017,198442
+DE22B:Straubing-Bogen,2018,199676
+DE22B:Straubing-Bogen,2019,201298
+DE22B:Straubing-Bogen,2020,202240
+DE22C:Dingolfing-Landau,2017,190070
+DE22C:Dingolfing-Landau,2018,191662
+DE22C:Dingolfing-Landau,2019,192434
+DE22C:Dingolfing-Landau,2020,193366
+"DE231:Amberg, Kreisfreie Stadt",2017,84696
+"DE231:Amberg, Kreisfreie Stadt",2018,84496
+"DE231:Amberg, Kreisfreie Stadt",2019,83940
+"DE231:Amberg, Kreisfreie Stadt",2020,84414
+"DE232:Regensburg, Kreisfreie Stadt",2017,297276
+"DE232:Regensburg, Kreisfreie Stadt",2018,301788
+"DE232:Regensburg, Kreisfreie Stadt",2019,305220
+"DE232:Regensburg, Kreisfreie Stadt",2020,306188
+"DE233:Weiden i. d. Opf, Kreisfreie Stadt",2017,84988
+"DE233:Weiden i. d. Opf, Kreisfreie Stadt",2018,85086
+"DE233:Weiden i. d. Opf, Kreisfreie Stadt",2019,85040
+"DE233:Weiden i. d. Opf, Kreisfreie Stadt",2020,85486
+DE234:Amberg-Sulzbach,2017,206018
+DE234:Amberg-Sulzbach,2018,205672
+DE234:Amberg-Sulzbach,2019,206218
+DE234:Amberg-Sulzbach,2020,206098
+DE235:Cham,2017,253836
+DE235:Cham,2018,254678
+DE235:Cham,2019,255764
+DE235:Cham,2020,255996
+DE236:Neumarkt i. d. OPf.,2017,263324
+DE236:Neumarkt i. d. OPf.,2018,265288
+DE236:Neumarkt i. d. OPf.,2019,267122
+DE236:Neumarkt i. d. OPf.,2020,269146
+DE237:Neustadt a. d. Waldnaab,2017,189056
+DE237:Neustadt a. d. Waldnaab,2018,188972
+DE237:Neustadt a. d. Waldnaab,2019,188704
+DE237:Neustadt a. d. Waldnaab,2020,188900
+"DE238:Regensburg, Landkreis",2017,380962
+"DE238:Regensburg, Landkreis",2018,384400
+"DE238:Regensburg, Landkreis",2019,387144
+"DE238:Regensburg, Landkreis",2020,388140
+DE239:Schwandorf,2017,290764
+DE239:Schwandorf,2018,292974
+DE239:Schwandorf,2019,294378
+DE239:Schwandorf,2020,295744
+DE23:Oberpfalz,2017,2196756
+DE23:Oberpfalz,2018,2208814
+DE23:Oberpfalz,2019,2218538
+DE23:Oberpfalz,2020,2224204
+DE23A:Tirschenreuth,2017,145836
+DE23A:Tirschenreuth,2018,145460
+DE23A:Tirschenreuth,2019,145008
+DE23A:Tirschenreuth,2020,144092
+"DE241:Bamberg, Kreisfreie Stadt",2017,151486
+"DE241:Bamberg, Kreisfreie Stadt",2018,154358
+"DE241:Bamberg, Kreisfreie Stadt",2019,155184
+"DE241:Bamberg, Kreisfreie Stadt",2020,154746
+"DE242:Bayreuth, Kreisfreie Stadt",2017,146130
+"DE242:Bayreuth, Kreisfreie Stadt",2018,147998
+"DE242:Bayreuth, Kreisfreie Stadt",2019,149314
+"DE242:Bayreuth, Kreisfreie Stadt",2020,149566
+"DE243:Coburg, Kreisfreie Stadt",2017,82142
+"DE243:Coburg, Kreisfreie Stadt",2018,82472
+"DE243:Coburg, Kreisfreie Stadt",2019,82498
+"DE243:Coburg, Kreisfreie Stadt",2020,82144
+"DE244:Hof, Kreisfreie Stadt",2017,90366
+"DE244:Hof, Kreisfreie Stadt",2018,91900
+"DE244:Hof, Kreisfreie Stadt",2019,91860
+"DE244:Hof, Kreisfreie Stadt",2020,91650
+"DE245:Bamberg, Landkreis",2017,292084
+"DE245:Bamberg, Landkreis",2018,293168
+"DE245:Bamberg, Landkreis",2019,294172
+"DE245:Bamberg, Landkreis",2020,294326
+"DE246:Bayreuth, Landkreis",2017,207752
+"DE246:Bayreuth, Landkreis",2018,207610
+"DE246:Bayreuth, Landkreis",2019,207312
+"DE246:Bayreuth, Landkreis",2020,207328
+"DE247:Coburg, Landkreis",2017,173468
+"DE247:Coburg, Landkreis",2018,173770
+"DE247:Coburg, Landkreis",2019,173812
+"DE247:Coburg, Landkreis",2020,173494
+DE248:Forchheim,2017,230518
+DE248:Forchheim,2018,231362
+DE248:Forchheim,2019,232198
+DE248:Forchheim,2020,232406
+"DE249:Hof, Landkreis",2017,191830
+"DE249:Hof, Landkreis",2018,191546
+"DE249:Hof, Landkreis",2019,190622
+"DE249:Hof, Landkreis",2020,189602
+DE24:Oberfranken,2017,2124788
+DE24:Oberfranken,2018,2133680
+DE24:Oberfranken,2019,2134964
+DE24:Oberfranken,2020,2130742
+DE24A:Kronach,2017,135226
+DE24A:Kronach,2018,134948
+DE24A:Kronach,2019,134270
+DE24A:Kronach,2020,133486
+DE24B:Kulmbach,2017,143986
+DE24B:Kulmbach,2018,144024
+DE24B:Kulmbach,2019,143690
+DE24B:Kulmbach,2020,143132
+DE24C:Lichtenfels,2017,133280
+DE24C:Lichtenfels,2018,133554
+DE24C:Lichtenfels,2019,133676
+DE24C:Lichtenfels,2020,133552
+DE24D:Wunsiedel i. Fichtelgebirge,2017,146520
+DE24D:Wunsiedel i. Fichtelgebirge,2018,146970
+DE24D:Wunsiedel i. Fichtelgebirge,2019,146356
+DE24D:Wunsiedel i. Fichtelgebirge,2020,145310
+"DE251:Ansbach, Kreisfreie Stadt",2017,83064
+"DE251:Ansbach, Kreisfreie Stadt",2018,83304
+"DE251:Ansbach, Kreisfreie Stadt",2019,83694
+"DE251:Ansbach, Kreisfreie Stadt",2020,83596
+"DE252:Erlangen, Kreisfreie Stadt",2017,220476
+"DE252:Erlangen, Kreisfreie Stadt",2018,221996
+"DE252:Erlangen, Kreisfreie Stadt",2019,223924
+"DE252:Erlangen, Kreisfreie Stadt",2020,225056
+"DE253:Fürth, Kreisfreie Stadt",2017,250806
+"DE253:Fürth, Kreisfreie Stadt",2018,253052
+"DE253:Fürth, Kreisfreie Stadt",2019,255496
+"DE253:Fürth, Kreisfreie Stadt",2020,256994
+"DE254:Nürnberg, Kreisfreie Stadt",2017,1023256
+"DE254:Nürnberg, Kreisfreie Stadt",2018,1030402
+"DE254:Nürnberg, Kreisfreie Stadt",2019,1036730
+"DE254:Nürnberg, Kreisfreie Stadt",2020,1036740
+"DE255:Schwabach, Kreisfreie Stadt",2017,81414
+"DE255:Schwabach, Kreisfreie Stadt",2018,81562
+"DE255:Schwabach, Kreisfreie Stadt",2019,81584
+"DE255:Schwabach, Kreisfreie Stadt",2020,81962
+"DE256:Ansbach, Landkreis",2017,364356
+"DE256:Ansbach, Landkreis",2018,366512
+"DE256:Ansbach, Landkreis",2019,367898
+"DE256:Ansbach, Landkreis",2020,369182
+DE257:Erlangen-Höchstadt,2017,269280
+DE257:Erlangen-Höchstadt,2018,270668
+DE257:Erlangen-Höchstadt,2019,272542
+DE257:Erlangen-Höchstadt,2020,274524
+"DE258:Fürth, Landkreis",2017,231942
+"DE258:Fürth, Landkreis",2018,232386
+"DE258:Fürth, Landkreis",2019,234774
+"DE258:Fürth, Landkreis",2020,235706
+DE259:Nürnberger Land,2017,337786
+DE259:Nürnberger Land,2018,339504
+DE259:Nürnberger Land,2019,340730
+DE259:Nürnberger Land,2020,341584
+DE25:Mittelfranken,2017,3500118
+DE25:Mittelfranken,2018,3519286
+DE25:Mittelfranken,2019,3540802
+DE25:Mittelfranken,2020,3550338
+DE25A:Neustadt a. d. Aisch-Bad Windsheim,2017,198664
+DE25A:Neustadt a. d. Aisch-Bad Windsheim,2018,199282
+DE25A:Neustadt a. d. Aisch-Bad Windsheim,2019,200728
+DE25A:Neustadt a. d. Aisch-Bad Windsheim,2020,202028
+DE25B:Roth,2017,251126
+DE25B:Roth,2018,252202
+DE25B:Roth,2019,253916
+DE25B:Roth,2020,253498
+DE25C:Weißenburg-Gunzenhausen,2017,187948
+DE25C:Weißenburg-Gunzenhausen,2018,188416
+DE25C:Weißenburg-Gunzenhausen,2019,188786
+DE25C:Weißenburg-Gunzenhausen,2020,189468
+"DE261:Aschaffenburg, Kreisfreie Stadt",2017,138374
+"DE261:Aschaffenburg, Kreisfreie Stadt",2018,139856
+"DE261:Aschaffenburg, Kreisfreie Stadt",2019,141054
+"DE261:Aschaffenburg, Kreisfreie Stadt",2020,142004
+"DE262:Schweinfurt, Kreisfreie Stadt",2017,105448
+"DE262:Schweinfurt, Kreisfreie Stadt",2018,106874
+"DE262:Schweinfurt, Kreisfreie Stadt",2019,108064
+"DE262:Schweinfurt, Kreisfreie Stadt",2020,106852
+"DE263:Würzburg, Kreisfreie Stadt",2017,252020
+"DE263:Würzburg, Kreisfreie Stadt",2018,253270
+"DE263:Würzburg, Kreisfreie Stadt",2019,255760
+"DE263:Würzburg, Kreisfreie Stadt",2020,255868
+"DE264:Aschaffenburg, Landkreis",2017,347008
+"DE264:Aschaffenburg, Landkreis",2018,347938
+"DE264:Aschaffenburg, Landkreis",2019,348416
+"DE264:Aschaffenburg, Landkreis",2020,348400
+DE265:Bad Kissingen,2017,206200
+DE265:Bad Kissingen,2018,206530
+DE265:Bad Kissingen,2019,206436
+DE265:Bad Kissingen,2020,206470
+DE266:Rhön-Grabfeld,2017,159710
+DE266:Rhön-Grabfeld,2018,159592
+DE266:Rhön-Grabfeld,2019,159380
+DE266:Rhön-Grabfeld,2020,159270
+DE267:Haßberge,2017,168746
+DE267:Haßberge,2018,168928
+DE267:Haßberge,2019,169198
+DE267:Haßberge,2020,168768
+DE268:Kitzingen,2017,179496
+DE268:Kitzingen,2018,180858
+DE268:Kitzingen,2019,181818
+DE268:Kitzingen,2020,182310
+DE269:Miltenberg,2017,257086
+DE269:Miltenberg,2018,256968
+DE269:Miltenberg,2019,257512
+DE269:Miltenberg,2020,257486
+DE26:Unterfranken,2017,2618418
+DE26:Unterfranken,2018,2626750
+DE26:Unterfranken,2019,2634248
+DE26:Unterfranken,2020,2635238
+DE26A:Main-Spessart,2017,252602
+DE26A:Main-Spessart,2018,253046
+DE26A:Main-Spessart,2019,252730
+DE26A:Main-Spessart,2020,252316
+"DE26B:Schweinfurt, Landkreis",2017,229646
+"DE26B:Schweinfurt, Landkreis",2018,230210
+"DE26B:Schweinfurt, Landkreis",2019,230212
+"DE26B:Schweinfurt, Landkreis",2020,230890
+"DE26C:Würzburg, Landkreis",2017,322082
+"DE26C:Würzburg, Landkreis",2018,322680
+"DE26C:Würzburg, Landkreis",2019,323668
+"DE26C:Würzburg, Landkreis",2020,324604
+"DE271:Augsburg, Kreisfreie Stadt",2017,579168
+"DE271:Augsburg, Kreisfreie Stadt",2018,585702
+"DE271:Augsburg, Kreisfreie Stadt",2019,590270
+"DE271:Augsburg, Kreisfreie Stadt",2020,593164
+"DE272:Kaufbeuren, Kreisfreie Stadt",2017,86268
+"DE272:Kaufbeuren, Kreisfreie Stadt",2018,86956
+"DE272:Kaufbeuren, Kreisfreie Stadt",2019,87786
+"DE272:Kaufbeuren, Kreisfreie Stadt",2020,88796
+"DE273:Kempten (Allgäu), Kreisfreie Stadt",2017,135058
+"DE273:Kempten (Allgäu), Kreisfreie Stadt",2018,136660
+"DE273:Kempten (Allgäu), Kreisfreie Stadt",2019,137814
+"DE273:Kempten (Allgäu), Kreisfreie Stadt",2020,138302
+"DE274:Memmingen, Kreisfreie Stadt",2017,86586
+"DE274:Memmingen, Kreisfreie Stadt",2018,86940
+"DE274:Memmingen, Kreisfreie Stadt",2019,87674
+"DE274:Memmingen, Kreisfreie Stadt",2020,88200
+DE275:Aichach-Friedberg,2017,262798
+DE275:Aichach-Friedberg,2018,265192
+DE275:Aichach-Friedberg,2019,267192
+DE275:Aichach-Friedberg,2020,269310
+"DE276:Augsburg, Landkreis",2017,495078
+"DE276:Augsburg, Landkreis",2018,499676
+"DE276:Augsburg, Landkreis",2019,503068
+"DE276:Augsburg, Landkreis",2020,506936
+DE277:Dillingen a.d. Donau,2017,189112
+DE277:Dillingen a.d. Donau,2018,190318
+DE277:Dillingen a.d. Donau,2019,192042
+DE277:Dillingen a.d. Donau,2020,193124
+DE278:Günzburg,2017,246996
+DE278:Günzburg,2018,249038
+DE278:Günzburg,2019,251494
+DE278:Günzburg,2020,254054
+DE279:Neu-Ulm,2017,342022
+DE279:Neu-Ulm,2018,345092
+DE279:Neu-Ulm,2019,348400
+DE279:Neu-Ulm,2020,350408
+DE27:Schwaben,2017,3715982
+DE27:Schwaben,2018,3746736
+DE27:Schwaben,2019,3775508
+DE27:Schwaben,2020,3798884
+DE27A:Lindau (Bodensee),2017,161922
+DE27A:Lindau (Bodensee),2018,162296
+DE27A:Lindau (Bodensee),2019,163338
+DE27A:Lindau (Bodensee),2020,163962
+DE27B:Ostallgäu,2017,276530
+DE27B:Ostallgäu,2018,278556
+DE27B:Ostallgäu,2019,280632
+DE27B:Ostallgäu,2020,282364
+DE27C:Unterallgäu,2017,282330
+DE27C:Unterallgäu,2018,285088
+DE27C:Unterallgäu,2019,288082
+DE27C:Unterallgäu,2020,290682
+DE27D:Donau-Ries,2017,264596
+DE27D:Donau-Ries,2018,266086
+DE27D:Donau-Ries,2019,266992
+DE27D:Donau-Ries,2020,267566
+DE27E:Oberallgäu,2017,307518
+DE27E:Oberallgäu,2018,309136
+DE27E:Oberallgäu,2019,310724
+DE27E:Oberallgäu,2020,312016
+DE2:Bayern,2017,25861502
+DE2:Bayern,2018,25994408
+DE2:Bayern,2019,26153442
+DE2:Bayern,2020,26249474
+DE300:Berlin,2017,7149660
+DE300:Berlin,2018,7226990
+DE300:Berlin,2019,7289652
+DE300:Berlin,2020,7338982
+DE30:Berlin,2017,7149660
+DE30:Berlin,2018,7226990
+DE30:Berlin,2019,7289652
+DE30:Berlin,2020,7338982
+DE3:Berlin,2017,7149660
+DE3:Berlin,2018,7226990
+DE3:Berlin,2019,7289652
+DE3:Berlin,2020,7338982
+"DE401:Brandenburg an der Havel, Kreisfreie Stadt",2017,143328
+"DE401:Brandenburg an der Havel, Kreisfreie Stadt",2018,143772
+"DE401:Brandenburg an der Havel, Kreisfreie Stadt",2019,144248
+"DE401:Brandenburg an der Havel, Kreisfreie Stadt",2020,144368
+"DE402:Cottbus, Kreisfreie Stadt",2017,200832
+"DE402:Cottbus, Kreisfreie Stadt",2018,202072
+"DE402:Cottbus, Kreisfreie Stadt",2019,200438
+"DE402:Cottbus, Kreisfreie Stadt",2020,199356
+"DE403:Frankfurt (Oder), Kreisfreie Stadt",2017,116386
+"DE403:Frankfurt (Oder), Kreisfreie Stadt",2018,116474
+"DE403:Frankfurt (Oder), Kreisfreie Stadt",2019,115746
+"DE403:Frankfurt (Oder), Kreisfreie Stadt",2020,115502
+"DE404:Potsdam, Kreisfreie Stadt",2017,343620
+"DE404:Potsdam, Kreisfreie Stadt",2018,351420
+"DE404:Potsdam, Kreisfreie Stadt",2019,356178
+"DE404:Potsdam, Kreisfreie Stadt",2020,360668
+DE405:Barnim,2017,358730
+DE405:Barnim,2018,361728
+DE405:Barnim,2019,365520
+DE405:Barnim,2020,370488
+DE406:Dahme-Spreewald,2017,332148
+DE406:Dahme-Spreewald,2018,334638
+DE406:Dahme-Spreewald,2019,338134
+DE406:Dahme-Spreewald,2020,341582
+DE407:Elbe-Elster,2017,208794
+DE407:Elbe-Elster,2018,206910
+DE407:Elbe-Elster,2019,205276
+DE407:Elbe-Elster,2020,203654
+DE408:Havelland,2017,319370
+DE408:Havelland,2018,321420
+DE408:Havelland,2019,323818
+DE408:Havelland,2020,325992
+DE409:Märkisch-Oderland,2017,383370
+DE409:Märkisch-Oderland,2018,385842
+DE409:Märkisch-Oderland,2019,388656
+DE409:Märkisch-Oderland,2020,391502
+DE40:Brandenburg,2017,4989296
+DE40:Brandenburg,2018,5008080
+DE40:Brandenburg,2019,5023834
+DE40:Brandenburg,2020,5043786
+DE40A:Oberhavel,2017,417278
+DE40A:Oberhavel,2018,419786
+DE40A:Oberhavel,2019,422498
+DE40A:Oberhavel,2020,425828
+DE40B:Oberspreewald-Lausitz,2017,223924
+DE40B:Oberspreewald-Lausitz,2018,222244
+DE40B:Oberspreewald-Lausitz,2019,220952
+DE40B:Oberspreewald-Lausitz,2020,218742
+DE40C:Oder-Spree,2017,357698
+DE40C:Oder-Spree,2018,356694
+DE40C:Oder-Spree,2019,357316
+DE40C:Oder-Spree,2020,357606
+DE40D:Ostprignitz-Ruppin,2017,198828
+DE40D:Ostprignitz-Ruppin,2018,198736
+DE40D:Ostprignitz-Ruppin,2019,198156
+DE40D:Ostprignitz-Ruppin,2020,197722
+DE40E:Potsdam-Mittelmark,2017,424414
+DE40E:Potsdam-Mittelmark,2018,426428
+DE40E:Potsdam-Mittelmark,2019,429328
+DE40E:Potsdam-Mittelmark,2020,433132
+DE40F:Prignitz,2017,155626
+DE40F:Prignitz,2018,154526
+DE40F:Prignitz,2019,153016
+DE40F:Prignitz,2020,152316
+DE40G:Spree-Neiße,2017,233652
+DE40G:Spree-Neiße,2018,230912
+DE40G:Spree-Neiße,2019,228858
+DE40G:Spree-Neiße,2020,227440
+DE40H:Teltow-Fläming,2017,329542
+DE40H:Teltow-Fläming,2018,333780
+DE40H:Teltow-Fläming,2019,336592
+DE40H:Teltow-Fläming,2020,339994
+DE40I:Uckermark,2017,241756
+DE40I:Uckermark,2018,240698
+DE40I:Uckermark,2019,239104
+DE40I:Uckermark,2020,237894
+DE4:Brandenburg,2017,4989296
+DE4:Brandenburg,2018,5008080
+DE4:Brandenburg,2019,5023834
+DE4:Brandenburg,2020,5043786
+"DE501:Bremen, Kreisfreie Stadt",2017,1131438
+"DE501:Bremen, Kreisfreie Stadt",2018,1136012
+"DE501:Bremen, Kreisfreie Stadt",2019,1138704
+"DE501:Bremen, Kreisfreie Stadt",2020,1135118
+"DE502:Bremerhaven, Kreisfreie Stadt",2017,226068
+"DE502:Bremerhaven, Kreisfreie Stadt",2018,226052
+"DE502:Bremerhaven, Kreisfreie Stadt",2019,227268
+"DE502:Bremerhaven, Kreisfreie Stadt",2020,227286
+DE50:Bremen,2017,1357506
+DE50:Bremen,2018,1362064
+DE50:Bremen,2019,1365972
+DE50:Bremen,2020,1362404
+DE5:Bremen,2017,1357506
+DE5:Bremen,2018,1362064
+DE5:Bremen,2019,1365972
+DE5:Bremen,2020,1362404
+DE600:Hamburg,2017,3620876
+DE600:Hamburg,2018,3661168
+DE600:Hamburg,2019,3682358
+DE600:Hamburg,2020,3694506
+DE60:Hamburg,2017,3620876
+DE60:Hamburg,2018,3661168
+DE60:Hamburg,2019,3682358
+DE60:Hamburg,2020,3694506
+DE6:Hamburg,2017,3620876
+DE6:Hamburg,2018,3661168
+DE6:Hamburg,2019,3682358
+DE6:Hamburg,2020,3694506
+"DE711:Darmstadt, Kreisfreie Stadt",2017,314874
+"DE711:Darmstadt, Kreisfreie Stadt",2018,316508
+"DE711:Darmstadt, Kreisfreie Stadt",2019,318414
+"DE711:Darmstadt, Kreisfreie Stadt",2020,319756
+"DE712:Frankfurt am Main, Kreisfreie Stadt",2017,1472828
+"DE712:Frankfurt am Main, Kreisfreie Stadt",2018,1493756
+"DE712:Frankfurt am Main, Kreisfreie Stadt",2019,1506112
+"DE712:Frankfurt am Main, Kreisfreie Stadt",2020,1526760
+"DE713:Offenbach am Main, Kreisfreie Stadt",2017,249178
+"DE713:Offenbach am Main, Kreisfreie Stadt",2018,253316
+"DE713:Offenbach am Main, Kreisfreie Stadt",2019,257488
+"DE713:Offenbach am Main, Kreisfreie Stadt",2020,260560
+"DE714:Wiesbaden, Kreisfreie Stadt",2017,555238
+"DE714:Wiesbaden, Kreisfreie Stadt",2018,557308
+"DE714:Wiesbaden, Kreisfreie Stadt",2019,556684
+"DE714:Wiesbaden, Kreisfreie Stadt",2020,556948
+DE715:Bergstraße,2017,535870
+DE715:Bergstraße,2018,537560
+DE715:Bergstraße,2019,539388
+DE715:Bergstraße,2020,540680
+DE716:Darmstadt-Dieburg,2017,589488
+DE716:Darmstadt-Dieburg,2018,592096
+DE716:Darmstadt-Dieburg,2019,594798
+DE716:Darmstadt-Dieburg,2020,595688
+DE717:Groß-Gerau,2017,538090
+DE717:Groß-Gerau,2018,542806
+DE717:Groß-Gerau,2019,549052
+DE717:Groß-Gerau,2020,551452
+DE718:Hochtaunuskreis,2017,469982
+DE718:Hochtaunuskreis,2018,471990
+DE718:Hochtaunuskreis,2019,473128
+DE718:Hochtaunuskreis,2020,473828
+DE719:Main-Kinzig-Kreis,2017,833430
+DE719:Main-Kinzig-Kreis,2018,836416
+DE719:Main-Kinzig-Kreis,2019,837900
+DE719:Main-Kinzig-Kreis,2020,841104
+DE71:Darmstadt,2017,7902468
+DE71:Darmstadt,2018,7956100
+DE71:Darmstadt,2019,7997448
+DE71:Darmstadt,2020,8039922
+DE71A:Main-Taunus-Kreis,2017,471416
+DE71A:Main-Taunus-Kreis,2018,473938
+DE71A:Main-Taunus-Kreis,2019,475470
+DE71A:Main-Taunus-Kreis,2020,477116
+DE71B:Odenwaldkreis,2017,192946
+DE71B:Odenwaldkreis,2018,193194
+DE71B:Odenwaldkreis,2019,193596
+DE71B:Odenwaldkreis,2020,193406
+"DE71C:Offenbach, Landkreis",2017,699964
+"DE71C:Offenbach, Landkreis",2018,703384
+"DE71C:Offenbach, Landkreis",2019,708184
+"DE71C:Offenbach, Landkreis",2020,711626
+DE71D:Rheingau-Taunus-Kreis,2017,371336
+DE71D:Rheingau-Taunus-Kreis,2018,373204
+DE71D:Rheingau-Taunus-Kreis,2019,374314
+DE71D:Rheingau-Taunus-Kreis,2020,374320
+DE71E:Wetteraukreis,2017,607828
+DE71E:Wetteraukreis,2018,610624
+DE71E:Wetteraukreis,2019,612920
+DE71E:Wetteraukreis,2020,616678
+"DE721:Gießen, Landkreis",2017,531398
+"DE721:Gießen, Landkreis",2018,534112
+"DE721:Gießen, Landkreis",2019,537752
+"DE721:Gießen, Landkreis",2020,541376
+DE722:Lahn-Dill-Kreis,2017,508148
+DE722:Lahn-Dill-Kreis,2018,508328
+DE722:Lahn-Dill-Kreis,2019,507554
+DE722:Lahn-Dill-Kreis,2020,506638
+DE723:Limburg-Weilburg,2017,344240
+DE723:Limburg-Weilburg,2018,343942
+DE723:Limburg-Weilburg,2019,344166
+DE723:Limburg-Weilburg,2020,343824
+DE724:Marburg-Biedenkopf,2017,490026
+DE724:Marburg-Biedenkopf,2018,492330
+DE724:Marburg-Biedenkopf,2019,493296
+DE724:Marburg-Biedenkopf,2020,494168
+DE725:Vogelsbergkreis,2017,213474
+DE725:Vogelsbergkreis,2018,212902
+DE725:Vogelsbergkreis,2019,211756
+DE725:Vogelsbergkreis,2020,211286
+DE72:Gießen,2017,2087286
+DE72:Gießen,2018,2091614
+DE72:Gießen,2019,2094524
+DE72:Gießen,2020,2097292
+"DE731:Kassel, Kreisfreie Stadt",2017,398124
+"DE731:Kassel, Kreisfreie Stadt",2018,401472
+"DE731:Kassel, Kreisfreie Stadt",2019,403170
+"DE731:Kassel, Kreisfreie Stadt",2020,404274
+DE732:Fulda,2017,442340
+DE732:Fulda,2018,443566
+DE732:Fulda,2019,445168
+DE732:Fulda,2020,446290
+DE733:Hersfeld-Rotenburg,2017,242074
+DE733:Hersfeld-Rotenburg,2018,242202
+DE733:Hersfeld-Rotenburg,2019,241658
+DE733:Hersfeld-Rotenburg,2020,241438
+"DE734:Kassel, Landkreis",2017,473810
+"DE734:Kassel, Landkreis",2018,473348
+"DE734:Kassel, Landkreis",2019,473266
+"DE734:Kassel, Landkreis",2020,473528
+DE735:Schwalm-Eder-Kreis,2017,362210
+DE735:Schwalm-Eder-Kreis,2018,361508
+DE735:Schwalm-Eder-Kreis,2019,360444
+DE735:Schwalm-Eder-Kreis,2020,359346
+DE736:Waldeck-Frankenberg,2017,315934
+DE736:Waldeck-Frankenberg,2018,314512
+DE736:Waldeck-Frankenberg,2019,313906
+DE736:Waldeck-Frankenberg,2020,312812
+DE737:Werra-Meißner-Kreis,2017,201930
+DE737:Werra-Meißner-Kreis,2018,202202
+DE737:Werra-Meißner-Kreis,2019,202034
+DE737:Werra-Meißner-Kreis,2020,201258
+DE73:Kassel,2017,2436422
+DE73:Kassel,2018,2438810
+DE73:Kassel,2019,2439646
+DE73:Kassel,2020,2438946
+DE7:Hessen,2017,12426176
+DE7:Hessen,2018,12486524
+DE7:Hessen,2019,12531618
+DE7:Hessen,2020,12576160
+"DE803:Rostock, Kreisfreie Stadt",2017,415026
+"DE803:Rostock, Kreisfreie Stadt",2018,416818
+"DE803:Rostock, Kreisfreie Stadt",2019,417772
+"DE803:Rostock, Kreisfreie Stadt",2020,418382
+"DE804:Schwerin, Kreisfreie Stadt",2017,191336
+"DE804:Schwerin, Kreisfreie Stadt",2018,191594
+"DE804:Schwerin, Kreisfreie Stadt",2019,191636
+"DE804:Schwerin, Kreisfreie Stadt",2020,191306
+DE80:Mecklenburg-Vorpommern,2017,3221348
+DE80:Mecklenburg-Vorpommern,2018,3222238
+DE80:Mecklenburg-Vorpommern,2019,3219350
+DE80:Mecklenburg-Vorpommern,2020,3216276
+DE80J:Mecklenburgische Seenplatte,2017,523632
+DE80J:Mecklenburgische Seenplatte,2018,521148
+DE80J:Mecklenburgische Seenplatte,2019,518260
+DE80J:Mecklenburgische Seenplatte,2020,516148
+DE80K:Landkreis Rostock,2017,427890
+DE80K:Landkreis Rostock,2018,429270
+DE80K:Landkreis Rostock,2019,430226
+DE80K:Landkreis Rostock,2020,431588
+DE80L:Vorpommern-Rügen,2017,449942
+DE80L:Vorpommern-Rügen,2018,450246
+DE80L:Vorpommern-Rügen,2019,449368
+DE80L:Vorpommern-Rügen,2020,449404
+DE80M:Nordwestmecklenburg,2017,313650
+DE80M:Nordwestmecklenburg,2018,313986
+DE80M:Nordwestmecklenburg,2019,313458
+DE80M:Nordwestmecklenburg,2020,314644
+DE80N:Vorpommern-Greifswald,2017,474748
+DE80N:Vorpommern-Greifswald,2018,474132
+DE80N:Vorpommern-Greifswald,2019,473394
+DE80N:Vorpommern-Greifswald,2020,471246
+DE80O:Ludwigslust-Parchim,2017,425124
+DE80O:Ludwigslust-Parchim,2018,425044
+DE80O:Ludwigslust-Parchim,2019,425236
+DE80O:Ludwigslust-Parchim,2020,423558
+DE8:Mecklenburg-Vorpommern,2017,3221348
+DE8:Mecklenburg-Vorpommern,2018,3222238
+DE8:Mecklenburg-Vorpommern,2019,3219350
+DE8:Mecklenburg-Vorpommern,2020,3216276
+"DE911:Braunschweig, Kreisfreie Stadt",2017,497334
+"DE911:Braunschweig, Kreisfreie Stadt",2018,496046
+"DE911:Braunschweig, Kreisfreie Stadt",2019,496584
+"DE911:Braunschweig, Kreisfreie Stadt",2020,498812
+"DE912:Salzgitter, Kreisfreie Stadt",2017,207336
+"DE912:Salzgitter, Kreisfreie Stadt",2018,209096
+"DE912:Salzgitter, Kreisfreie Stadt",2019,209896
+"DE912:Salzgitter, Kreisfreie Stadt",2020,208582
+"DE913:Wolfsburg, Kreisfreie Stadt",2017,247818
+"DE913:Wolfsburg, Kreisfreie Stadt",2018,247828
+"DE913:Wolfsburg, Kreisfreie Stadt",2019,248302
+"DE913:Wolfsburg, Kreisfreie Stadt",2020,248742
+DE914:Gifhorn,2017,349498
+DE914:Gifhorn,2018,350158
+DE914:Gifhorn,2019,351840
+DE914:Gifhorn,2020,353046
+DE916:Goslar,2017,275958
+DE916:Goslar,2018,275126
+DE916:Goslar,2019,274028
+DE916:Goslar,2020,272584
+DE917:Helmstedt,2017,184158
+DE917:Helmstedt,2018,183440
+DE917:Helmstedt,2019,182614
+DE917:Helmstedt,2020,182594
+DE918:Northeim,2017,267220
+DE918:Northeim,2018,266092
+DE918:Northeim,2019,265530
+DE918:Northeim,2020,264570
+DE91:Braunschweig,2017,3191218
+DE91:Braunschweig,2018,3191468
+DE91:Braunschweig,2019,3192792
+DE91:Braunschweig,2020,3189858
+DE91A:Peine,2017,265958
+DE91A:Peine,2018,266736
+DE91A:Peine,2019,267930
+DE91A:Peine,2020,269602
+DE91B:Wolfenbüttel,2017,241808
+DE91B:Wolfenbüttel,2018,240874
+DE91B:Wolfenbüttel,2019,239920
+DE91B:Wolfenbüttel,2020,239244
+DE91C:Göttingen,2017,654130
+DE91C:Göttingen,2018,656072
+DE91C:Göttingen,2019,656148
+DE91C:Göttingen,2020,652082
+DE922:Diepholz,2017,430164
+DE922:Diepholz,2018,432024
+DE922:Diepholz,2019,433772
+DE922:Diepholz,2020,434178
+DE923:Hameln-Pyrmont,2017,296530
+DE923:Hameln-Pyrmont,2018,296592
+DE923:Hameln-Pyrmont,2019,297118
+DE923:Hameln-Pyrmont,2020,297098
+DE925:Hildesheim,2017,554600
+DE925:Hildesheim,2018,553280
+DE925:Hildesheim,2019,553188
+DE925:Hildesheim,2020,551634
+DE926:Holzminden,2017,143020
+DE926:Holzminden,2018,142288
+DE926:Holzminden,2019,141950
+DE926:Holzminden,2020,140916
+DE927:Nienburg (Weser),2017,243006
+DE927:Nienburg (Weser),2018,242940
+DE927:Nienburg (Weser),2019,242772
+DE927:Nienburg (Weser),2020,242780
+DE928:Schaumburg,2017,315232
+DE928:Schaumburg,2018,315766
+DE928:Schaumburg,2019,315562
+DE928:Schaumburg,2020,315640
+DE929:Region Hannover,2017,2297400
+DE929:Region Hannover,2018,2305350
+DE929:Region Hannover,2019,2315248
+DE929:Region Hannover,2020,2314230
+DE92:Hannover,2017,4279952
+DE92:Hannover,2018,4288240
+DE92:Hannover,2019,4299610
+DE92:Hannover,2020,4296476
+DE931:Celle,2017,356740
+DE931:Celle,2018,357528
+DE931:Celle,2019,357872
+DE931:Celle,2020,358022
+DE932:Cuxhaven,2017,397340
+DE932:Cuxhaven,2018,396200
+DE932:Cuxhaven,2019,396426
+DE932:Cuxhaven,2020,396076
+DE933:Harburg,2017,500652
+DE933:Harburg,2018,503022
+DE933:Harburg,2019,505552
+DE933:Harburg,2020,508862
+DE934:Lüchow-Dannenberg,2017,97650
+DE934:Lüchow-Dannenberg,2018,96714
+DE934:Lüchow-Dannenberg,2019,96848
+DE934:Lüchow-Dannenberg,2020,96824
+"DE935:Lüneburg, Landkreis",2017,363210
+"DE935:Lüneburg, Landkreis",2018,365860
+"DE935:Lüneburg, Landkreis",2019,366744
+"DE935:Lüneburg, Landkreis",2020,368278
+DE936:Osterholz,2017,225390
+DE936:Osterholz,2018,226210
+DE936:Osterholz,2019,227034
+DE936:Osterholz,2020,227856
+DE937:Rotenburg (Wümme),2017,326744
+DE937:Rotenburg (Wümme),2018,326754
+DE937:Rotenburg (Wümme),2019,326910
+DE937:Rotenburg (Wümme),2020,327564
+DE938:Heidekreis,2017,279282
+DE938:Heidekreis,2018,278198
+DE938:Heidekreis,2019,279510
+DE938:Heidekreis,2020,281346
+DE939:Stade,2017,403276
+DE939:Stade,2018,403774
+DE939:Stade,2019,406204
+DE939:Stade,2020,409024
+DE93:Lüneburg,2017,3407890
+DE93:Lüneburg,2018,3412928
+DE93:Lüneburg,2019,3421828
+DE93:Lüneburg,2020,3432896
+DE93A:Uelzen,2017,185922
+DE93A:Uelzen,2018,185488
+DE93A:Uelzen,2019,185144
+DE93A:Uelzen,2020,184778
+DE93B:Verden,2017,271684
+DE93B:Verden,2018,273180
+DE93B:Verden,2019,273584
+DE93B:Verden,2020,274266
+"DE941:Delmenhorst, Kreisfreie Stadt",2017,154090
+"DE941:Delmenhorst, Kreisfreie Stadt",2018,155042
+"DE941:Delmenhorst, Kreisfreie Stadt",2019,155214
+"DE941:Delmenhorst, Kreisfreie Stadt",2020,155118
+"DE942:Emden, Kreisfreie Stadt",2017,100972
+"DE942:Emden, Kreisfreie Stadt",2018,101214
+"DE942:Emden, Kreisfreie Stadt",2019,100390
+"DE942:Emden, Kreisfreie Stadt",2020,99826
+"DE943:Oldenburg (Oldenburg), Kreisfreie Stadt",2017,331422
+"DE943:Oldenburg (Oldenburg), Kreisfreie Stadt",2018,334162
+"DE943:Oldenburg (Oldenburg), Kreisfreie Stadt",2019,336420
+"DE943:Oldenburg (Oldenburg), Kreisfreie Stadt",2020,338154
+"DE944:Osnabrück, Kreisfreie Stadt",2017,328140
+"DE944:Osnabrück, Kreisfreie Stadt",2018,328748
+"DE944:Osnabrück, Kreisfreie Stadt",2019,329496
+"DE944:Osnabrück, Kreisfreie Stadt",2020,330502
+"DE945:Wilhelmshaven, Kreisfreie Stadt",2017,152402
+"DE945:Wilhelmshaven, Kreisfreie Stadt",2018,152632
+"DE945:Wilhelmshaven, Kreisfreie Stadt",2019,152556
+"DE945:Wilhelmshaven, Kreisfreie Stadt",2020,152178
+DE946:Ammerland,2017,245396
+DE946:Ammerland,2018,246754
+DE946:Ammerland,2019,248142
+DE946:Ammerland,2020,249718
+DE947:Aurich,2017,380132
+DE947:Aurich,2018,379898
+DE947:Aurich,2019,379696
+DE947:Aurich,2020,379388
+DE948:Cloppenburg,2017,331860
+DE948:Cloppenburg,2018,335850
+DE948:Cloppenburg,2019,338696
+DE948:Cloppenburg,2020,341364
+DE949:Emsland,2017,642782
+DE949:Emsland,2018,647272
+DE949:Emsland,2019,651314
+DE949:Emsland,2020,653908
+DE94:Weser-Ems,2017,5012310
+DE94:Weser-Ems,2018,5032914
+DE94:Weser-Ems,2019,5050666
+DE94:Weser-Ems,2020,5067986
+DE94A:Friesland (DE),2017,196818
+DE94A:Friesland (DE),2018,197018
+DE94A:Friesland (DE),2019,196920
+DE94A:Friesland (DE),2020,197408
+DE94B:Grafschaft Bentheim,2017,271540
+DE94B:Grafschaft Bentheim,2018,271718
+DE94B:Grafschaft Bentheim,2019,273022
+DE94B:Grafschaft Bentheim,2020,274324
+DE94C:Leer,2017,336506
+DE94C:Leer,2018,337892
+DE94C:Leer,2019,339618
+DE94C:Leer,2020,341512
+"DE94D:Oldenburg, Landkreis",2017,258968
+"DE94D:Oldenburg, Landkreis",2018,259848
+"DE94D:Oldenburg, Landkreis",2019,260288
+"DE94D:Oldenburg, Landkreis",2020,261780
+"DE94E:Osnabrück, Landkreis",2017,709614
+"DE94E:Osnabrück, Landkreis",2018,712280
+"DE94E:Osnabrück, Landkreis",2019,714686
+"DE94E:Osnabrück, Landkreis",2020,716160
+DE94F:Vechta,2017,279342
+DE94F:Vechta,2018,281080
+DE94F:Vechta,2019,283196
+DE94F:Vechta,2020,285628
+DE94G:Wesermarsch,2017,178564
+DE94G:Wesermarsch,2018,178044
+DE94G:Wesermarsch,2019,177248
+DE94G:Wesermarsch,2020,177166
+DE94H:Wittmund,2017,113762
+DE94H:Wittmund,2018,113462
+DE94H:Wittmund,2019,113764
+DE94H:Wittmund,2020,113852
+DE9:Niedersachsen,2017,15891370
+DE9:Niedersachsen,2018,15925550
+DE9:Niedersachsen,2019,15964896
+DE9:Niedersachsen,2020,15987216
+DE:Germany,2017,165043306
+DE:Germany,2018,165584702
+DE:Germany,2019,166038426
+DE:Germany,2020,166333422
+"DEA11:Düsseldorf, Kreisfreie Stadt",2017,1226460
+"DEA11:Düsseldorf, Kreisfreie Stadt",2018,1234560
+"DEA11:Düsseldorf, Kreisfreie Stadt",2019,1238588
+"DEA11:Düsseldorf, Kreisfreie Stadt",2020,1243754
+"DEA12:Duisburg, Kreisfreie Stadt",2017,999690
+"DEA12:Duisburg, Kreisfreie Stadt",2018,996220
+"DEA12:Duisburg, Kreisfreie Stadt",2019,997180
+"DEA12:Duisburg, Kreisfreie Stadt",2020,997372
+"DEA13:Essen, Kreisfreie Stadt",2017,1166168
+"DEA13:Essen, Kreisfreie Stadt",2018,1166786
+"DEA13:Essen, Kreisfreie Stadt",2019,1166218
+"DEA13:Essen, Kreisfreie Stadt",2020,1165520
+"DEA14:Krefeld, Kreisfreie Stadt",2017,453624
+"DEA14:Krefeld, Kreisfreie Stadt",2018,453398
+"DEA14:Krefeld, Kreisfreie Stadt",2019,454040
+"DEA14:Krefeld, Kreisfreie Stadt",2020,454834
+"DEA15:Mönchengladbach, Kreisfreie Stadt",2017,521850
+"DEA15:Mönchengladbach, Kreisfreie Stadt",2018,524376
+"DEA15:Mönchengladbach, Kreisfreie Stadt",2019,522908
+"DEA15:Mönchengladbach, Kreisfreie Stadt",2020,522068
+"DEA16:Mülheim an der Ruhr, Kreisfreie Stadt",2017,341872
+"DEA16:Mülheim an der Ruhr, Kreisfreie Stadt",2018,342530
+"DEA16:Mülheim an der Ruhr, Kreisfreie Stadt",2019,341760
+"DEA16:Mülheim an der Ruhr, Kreisfreie Stadt",2020,341264
+"DEA17:Oberhausen, Kreisfreie Stadt",2017,422764
+"DEA17:Oberhausen, Kreisfreie Stadt",2018,422844
+"DEA17:Oberhausen, Kreisfreie Stadt",2019,421658
+"DEA17:Oberhausen, Kreisfreie Stadt",2020,421528
+"DEA18:Remscheid, Kreisfreie Stadt",2017,221222
+"DEA18:Remscheid, Kreisfreie Stadt",2018,221168
+"DEA18:Remscheid, Kreisfreie Stadt",2019,221988
+"DEA18:Remscheid, Kreisfreie Stadt",2020,222676
+"DEA19:Solingen, Kreisfreie Stadt",2017,317816
+"DEA19:Solingen, Kreisfreie Stadt",2018,317606
+"DEA19:Solingen, Kreisfreie Stadt",2019,318720
+"DEA19:Solingen, Kreisfreie Stadt",2020,318490
+DEA1:Düsseldorf,2017,10381580
+DEA1:Düsseldorf,2018,10397640
+DEA1:Düsseldorf,2019,10404642
+DEA1:Düsseldorf,2020,10414914
+"DEA1A:Wuppertal, Kreisfreie Stadt",2017,704780
+"DEA1A:Wuppertal, Kreisfreie Stadt",2018,707180
+"DEA1A:Wuppertal, Kreisfreie Stadt",2019,708764
+"DEA1A:Wuppertal, Kreisfreie Stadt",2020,710200
+DEA1B:Kleve,2017,620658
+DEA1B:Kleve,2018,622540
+DEA1B:Kleve,2019,621948
+DEA1B:Kleve,2020,624930
+DEA1C:Mettmann,2017,969540
+DEA1C:Mettmann,2018,970818
+DEA1C:Mettmann,2019,971368
+DEA1C:Mettmann,2020,971140
+DEA1D:Rhein-Kreis Neuss,2017,894862
+DEA1D:Rhein-Kreis Neuss,2018,898816
+DEA1D:Rhein-Kreis Neuss,2019,902014
+DEA1D:Rhein-Kreis Neuss,2020,903460
+DEA1E:Viersen,2017,596844
+DEA1E:Viersen,2018,597466
+DEA1E:Viersen,2019,597870
+DEA1E:Viersen,2020,597726
+DEA1F:Wesel,2017,923430
+DEA1F:Wesel,2018,921332
+DEA1F:Wesel,2019,919618
+DEA1F:Wesel,2020,919952
+"DEA22:Bonn, Kreisfreie Stadt",2017,644250
+"DEA22:Bonn, Kreisfreie Stadt",2018,650980
+"DEA22:Bonn, Kreisfreie Stadt",2019,654516
+"DEA22:Bonn, Kreisfreie Stadt",2020,659346
+"DEA23:Köln, Kreisfreie Stadt",2017,2151870
+"DEA23:Köln, Kreisfreie Stadt",2018,2160788
+"DEA23:Köln, Kreisfreie Stadt",2019,2171328
+"DEA23:Köln, Kreisfreie Stadt",2020,2175726
+"DEA24:Leverkusen, Kreisfreie Stadt",2017,326226
+"DEA24:Leverkusen, Kreisfreie Stadt",2018,327154
+"DEA24:Leverkusen, Kreisfreie Stadt",2019,327676
+"DEA24:Leverkusen, Kreisfreie Stadt",2020,327458
+DEA26:Düren,2017,524144
+DEA26:Düren,2018,525778
+DEA26:Düren,2019,527444
+DEA26:Düren,2020,529276
+DEA27:Rhein-Erft-Kreis,2017,931098
+DEA27:Rhein-Erft-Kreis,2018,934418
+DEA27:Rhein-Erft-Kreis,2019,940178
+DEA27:Rhein-Erft-Kreis,2020,941230
+DEA28:Euskirchen,2017,382404
+DEA28:Euskirchen,2018,384254
+DEA28:Euskirchen,2019,385680
+DEA28:Euskirchen,2020,387312
+DEA29:Heinsberg,2017,505302
+DEA29:Heinsberg,2018,506212
+DEA29:Heinsberg,2019,508644
+DEA29:Heinsberg,2020,511110
+DEA2:Köln,2017,8878832
+DEA2:Köln,2018,8908456
+DEA2:Köln,2019,8937808
+DEA2:Köln,2020,8957694
+DEA2A:Oberbergischer Kreis,2017,546278
+DEA2A:Oberbergischer Kreis,2018,545936
+DEA2A:Oberbergischer Kreis,2019,544942
+DEA2A:Oberbergischer Kreis,2020,544114
+DEA2B:Rheinisch-Bergischer Kreis,2017,566608
+DEA2B:Rheinisch-Bergischer Kreis,2018,566688
+DEA2B:Rheinisch-Bergischer Kreis,2019,566910
+DEA2B:Rheinisch-Bergischer Kreis,2020,566542
+DEA2C:Rhein-Sieg-Kreis,2017,1195708
+DEA2C:Rhein-Sieg-Kreis,2018,1198112
+DEA2C:Rhein-Sieg-Kreis,2019,1199560
+DEA2C:Rhein-Sieg-Kreis,2020,1201528
+DEA2D:Städteregion Aachen,2017,1104944
+DEA2D:Städteregion Aachen,2018,1108136
+DEA2D:Städteregion Aachen,2019,1110930
+DEA2D:Städteregion Aachen,2020,1114052
+"DEA31:Bottrop, Kreisfreie Stadt",2017,234818
+"DEA31:Bottrop, Kreisfreie Stadt",2018,234728
+"DEA31:Bottrop, Kreisfreie Stadt",2019,234766
+"DEA31:Bottrop, Kreisfreie Stadt",2020,235130
+"DEA32:Gelsenkirchen, Kreisfreie Stadt",2017,525056
+"DEA32:Gelsenkirchen, Kreisfreie Stadt",2018,520610
+"DEA32:Gelsenkirchen, Kreisfreie Stadt",2019,521308
+"DEA32:Gelsenkirchen, Kreisfreie Stadt",2020,519290
+"DEA33:Münster, Kreisfreie Stadt",2017,623692
+"DEA33:Münster, Kreisfreie Stadt",2018,627118
+"DEA33:Münster, Kreisfreie Stadt",2019,628638
+"DEA33:Münster, Kreisfreie Stadt",2020,630586
+DEA34:Borken,2017,738452
+DEA34:Borken,2018,739436
+DEA34:Borken,2019,741352
+DEA34:Borken,2020,742678
+DEA35:Coesfeld,2017,438038
+DEA35:Coesfeld,2018,438720
+DEA35:Coesfeld,2019,439858
+DEA35:Coesfeld,2020,441172
+DEA36:Recklinghausen,2017,1234390
+DEA36:Recklinghausen,2018,1233648
+DEA36:Recklinghausen,2019,1230522
+DEA36:Recklinghausen,2020,1228274
+DEA37:Steinfurt,2017,888818
+DEA37:Steinfurt,2018,893130
+DEA37:Steinfurt,2019,895228
+DEA37:Steinfurt,2020,896440
+DEA38:Warendorf,2017,555488
+DEA38:Warendorf,2018,554916
+DEA38:Warendorf,2019,555566
+DEA38:Warendorf,2020,555680
+DEA3:Münster,2017,5238752
+DEA3:Münster,2018,5242306
+DEA3:Münster,2019,5247238
+DEA3:Münster,2020,5249250
+"DEA41:Bielefeld, Kreisfreie Stadt",2017,666902
+"DEA41:Bielefeld, Kreisfreie Stadt",2018,665104
+"DEA41:Bielefeld, Kreisfreie Stadt",2019,667572
+"DEA41:Bielefeld, Kreisfreie Stadt",2020,668390
+DEA42:Gütersloh,2017,723656
+DEA42:Gütersloh,2018,726098
+DEA42:Gütersloh,2019,728166
+DEA42:Gütersloh,2020,729876
+DEA43:Herford,2017,502148
+DEA43:Herford,2018,503078
+DEA43:Herford,2019,501566
+DEA43:Herford,2020,501156
+DEA44:Höxter,2017,283710
+DEA44:Höxter,2018,283130
+DEA44:Höxter,2019,281334
+DEA44:Höxter,2020,280502
+DEA45:Lippe,2017,697866
+DEA45:Lippe,2018,698138
+DEA45:Lippe,2019,696782
+DEA45:Lippe,2020,695028
+DEA46:Minden-Lübbecke,2017,623732
+DEA46:Minden-Lübbecke,2018,622414
+DEA46:Minden-Lübbecke,2019,621420
+DEA46:Minden-Lübbecke,2020,620818
+DEA47:Paderborn,2017,610396
+DEA47:Paderborn,2018,610724
+DEA47:Paderborn,2019,613780
+DEA47:Paderborn,2020,615678
+DEA4:Detmold,2017,4108410
+DEA4:Detmold,2018,4108686
+DEA4:Detmold,2019,4110620
+DEA4:Detmold,2020,4111448
+"DEA51:Bochum, Kreisfreie Stadt",2017,729840
+"DEA51:Bochum, Kreisfreie Stadt",2018,731058
+"DEA51:Bochum, Kreisfreie Stadt",2019,729256
+"DEA51:Bochum, Kreisfreie Stadt",2020,731174
+"DEA52:Dortmund, Kreisfreie Stadt",2017,1171626
+"DEA52:Dortmund, Kreisfreie Stadt",2018,1173200
+"DEA52:Dortmund, Kreisfreie Stadt",2019,1174020
+"DEA52:Dortmund, Kreisfreie Stadt",2020,1176500
+"DEA53:Hagen, Kreisfreie Stadt",2017,376532
+"DEA53:Hagen, Kreisfreie Stadt",2018,375460
+"DEA53:Hagen, Kreisfreie Stadt",2019,377628
+"DEA53:Hagen, Kreisfreie Stadt",2020,377372
+"DEA54:Hamm, Kreisfreie Stadt",2017,359142
+"DEA54:Hamm, Kreisfreie Stadt",2018,358370
+"DEA54:Hamm, Kreisfreie Stadt",2019,358222
+"DEA54:Hamm, Kreisfreie Stadt",2020,359832
+"DEA55:Herne, Kreisfreie Stadt",2017,313548
+"DEA55:Herne, Kreisfreie Stadt",2018,312980
+"DEA55:Herne, Kreisfreie Stadt",2019,312748
+"DEA55:Herne, Kreisfreie Stadt",2020,312898
+DEA56:Ennepe-Ruhr-Kreis,2017,650748
+DEA56:Ennepe-Ruhr-Kreis,2018,649340
+DEA56:Ennepe-Ruhr-Kreis,2019,648592
+DEA56:Ennepe-Ruhr-Kreis,2020,648212
+DEA57:Hochsauerlandkreis,2017,524538
+DEA57:Hochsauerlandkreis,2018,523182
+DEA57:Hochsauerlandkreis,2019,520950
+DEA57:Hochsauerlandkreis,2020,519554
+DEA58:Märkischer Kreis,2017,829772
+DEA58:Märkischer Kreis,2018,826766
+DEA58:Märkischer Kreis,2019,824240
+DEA58:Märkischer Kreis,2020,820444
+DEA59:Olpe,2017,269966
+DEA59:Olpe,2018,269616
+DEA59:Olpe,2019,269550
+DEA59:Olpe,2020,267910
+DEA5:Arnsberg,2017,7172626
+DEA5:Arnsberg,2018,7167180
+DEA5:Arnsberg,2019,7164994
+DEA5:Arnsberg,2020,7161136
+DEA5A:Siegen-Wittgenstein,2017,555866
+DEA5A:Siegen-Wittgenstein,2018,555954
+DEA5A:Siegen-Wittgenstein,2019,556420
+DEA5A:Siegen-Wittgenstein,2020,553888
+DEA5B:Soest,2017,603310
+DEA5B:Soest,2018,603386
+DEA5B:Soest,2019,603804
+DEA5B:Soest,2020,603570
+DEA5C:Unna,2017,787738
+DEA5C:Unna,2018,787868
+DEA5C:Unna,2019,789564
+DEA5C:Unna,2020,789782
+DEA:Nordrhein-Westfalen,2017,35780200
+DEA:Nordrhein-Westfalen,2018,35824268
+DEA:Nordrhein-Westfalen,2019,35865302
+DEA:Nordrhein-Westfalen,2020,35894442
+"DEB11:Koblenz, Kreisfreie Stadt",2017,227210
+"DEB11:Koblenz, Kreisfreie Stadt",2018,227688
+"DEB11:Koblenz, Kreisfreie Stadt",2019,228048
+"DEB11:Koblenz, Kreisfreie Stadt",2020,228104
+DEB12:Ahrweiler,2017,256910
+DEB12:Ahrweiler,2018,257828
+DEB12:Ahrweiler,2019,259454
+DEB12:Ahrweiler,2020,260172
+DEB13:Altenkirchen (Westerwald),2017,257922
+DEB13:Altenkirchen (Westerwald),2018,257582
+DEB13:Altenkirchen (Westerwald),2019,257410
+DEB13:Altenkirchen (Westerwald),2020,257610
+DEB14:Bad Kreuznach,2017,314784
+DEB14:Bad Kreuznach,2018,315098
+DEB14:Bad Kreuznach,2019,316160
+DEB14:Bad Kreuznach,2020,316690
+DEB15:Birkenfeld,2017,161598
+DEB15:Birkenfeld,2018,161456
+DEB15:Birkenfeld,2019,161440
+DEB15:Birkenfeld,2020,161902
+DEB17:Mayen-Koblenz,2017,425936
+DEB17:Mayen-Koblenz,2018,427108
+DEB17:Mayen-Koblenz,2019,428518
+DEB17:Mayen-Koblenz,2020,428868
+DEB18:Neuwied,2017,363074
+DEB18:Neuwied,2018,363310
+DEB18:Neuwied,2019,363882
+DEB18:Neuwied,2020,365622
+DEB1:Koblenz,2017,2984374
+DEB1:Koblenz,2018,2986110
+DEB1:Koblenz,2019,2991770
+DEB1:Koblenz,2020,2996446
+DEB1A:Rhein-Lahn-Kreis,2017,245106
+DEB1A:Rhein-Lahn-Kreis,2018,244762
+DEB1A:Rhein-Lahn-Kreis,2019,244616
+DEB1A:Rhein-Lahn-Kreis,2020,244594
+DEB1B:Westerwaldkreis,2017,402054
+DEB1B:Westerwaldkreis,2018,402078
+DEB1B:Westerwaldkreis,2019,403194
+DEB1B:Westerwaldkreis,2020,403808
+DEB1C:Cochem-Zell,2017,123728
+DEB1C:Cochem-Zell,2018,123324
+DEB1C:Cochem-Zell,2019,123174
+DEB1C:Cochem-Zell,2020,122750
+DEB1D:Rhein-Hunsrück-Kreis,2017,206052
+DEB1D:Rhein-Hunsrück-Kreis,2018,205876
+DEB1D:Rhein-Hunsrück-Kreis,2019,205874
+DEB1D:Rhein-Hunsrück-Kreis,2020,206326
+"DEB21:Trier, Kreisfreie Stadt",2017,220222
+"DEB21:Trier, Kreisfreie Stadt",2018,220026
+"DEB21:Trier, Kreisfreie Stadt",2019,221272
+"DEB21:Trier, Kreisfreie Stadt",2020,223056
+DEB22:Bernkastel-Wittlich,2017,224012
+DEB22:Bernkastel-Wittlich,2018,224268
+DEB22:Bernkastel-Wittlich,2019,224524
+DEB22:Bernkastel-Wittlich,2020,224966
+DEB23:Eifelkreis Bitburg-Prüm,2017,196042
+DEB23:Eifelkreis Bitburg-Prüm,2018,196426
+DEB23:Eifelkreis Bitburg-Prüm,2019,197122
+DEB23:Eifelkreis Bitburg-Prüm,2020,198116
+DEB24:Vulkaneifel,2017,121514
+DEB24:Vulkaneifel,2018,121410
+DEB24:Vulkaneifel,2019,121206
+DEB24:Vulkaneifel,2020,121292
+DEB25:Trier-Saarburg,2017,295666
+DEB25:Trier-Saarburg,2018,297064
+DEB25:Trier-Saarburg,2019,297890
+DEB25:Trier-Saarburg,2020,298796
+DEB2:Trier,2017,1057456
+DEB2:Trier,2018,1059194
+DEB2:Trier,2019,1062014
+DEB2:Trier,2020,1066226
+"DEB31:Frankenthal (Pfalz), Kreisfreie Stadt",2017,96890
+"DEB31:Frankenthal (Pfalz), Kreisfreie Stadt",2018,96834
+"DEB31:Frankenthal (Pfalz), Kreisfreie Stadt",2019,97122
+"DEB31:Frankenthal (Pfalz), Kreisfreie Stadt",2020,97524
+"DEB32:Kaiserslautern, Kreisfreie Stadt",2017,198604
+"DEB32:Kaiserslautern, Kreisfreie Stadt",2018,199368
+"DEB32:Kaiserslautern, Kreisfreie Stadt",2019,199690
+"DEB32:Kaiserslautern, Kreisfreie Stadt",2020,200060
+"DEB33:Landau in der Pfalz, Kreisfreie Stadt",2017,92012
+"DEB33:Landau in der Pfalz, Kreisfreie Stadt",2018,92584
+"DEB33:Landau in der Pfalz, Kreisfreie Stadt",2019,93354
+"DEB33:Landau in der Pfalz, Kreisfreie Stadt",2020,93762
+"DEB34:Ludwigshafen am Rhein, Kreisfreie Stadt",2017,333242
+"DEB34:Ludwigshafen am Rhein, Kreisfreie Stadt",2018,336994
+"DEB34:Ludwigshafen am Rhein, Kreisfreie Stadt",2019,342122
+"DEB34:Ludwigshafen am Rhein, Kreisfreie Stadt",2020,344506
+"DEB35:Mainz, Kreisfreie Stadt",2017,427056
+"DEB35:Mainz, Kreisfreie Stadt",2018,430220
+"DEB35:Mainz, Kreisfreie Stadt",2019,434236
+"DEB35:Mainz, Kreisfreie Stadt",2020,437156
+"DEB36:Neustadt an der Weinstraße, Kreisfreie Stadt",2017,106418
+"DEB36:Neustadt an der Weinstraße, Kreisfreie Stadt",2018,106706
+"DEB36:Neustadt an der Weinstraße, Kreisfreie Stadt",2019,106296
+"DEB36:Neustadt an der Weinstraße, Kreisfreie Stadt",2020,106528
+"DEB37:Pirmasens, Kreisfreie Stadt",2017,80832
+"DEB37:Pirmasens, Kreisfreie Stadt",2018,81264
+"DEB37:Pirmasens, Kreisfreie Stadt",2019,80806
+"DEB37:Pirmasens, Kreisfreie Stadt",2020,80462
+"DEB38:Speyer, Kreisfreie Stadt",2017,101102
+"DEB38:Speyer, Kreisfreie Stadt",2018,101862
+"DEB38:Speyer, Kreisfreie Stadt",2019,100756
+"DEB38:Speyer, Kreisfreie Stadt",2020,101122
+"DEB39:Worms, Kreisfreie Stadt",2017,165190
+"DEB39:Worms, Kreisfreie Stadt",2018,166162
+"DEB39:Worms, Kreisfreie Stadt",2019,166660
+"DEB39:Worms, Kreisfreie Stadt",2020,167084
+DEB3:Rheinhessen-Pfalz,2017,4090276
+DEB3:Rheinhessen-Pfalz,2018,4102054
+DEB3:Rheinhessen-Pfalz,2019,4115904
+DEB3:Rheinhessen-Pfalz,2020,4125134
+"DEB3A:Zweibrücken, Kreisfreie Stadt",2017,68856
+"DEB3A:Zweibrücken, Kreisfreie Stadt",2018,68540
+"DEB3A:Zweibrücken, Kreisfreie Stadt",2019,68418
+"DEB3A:Zweibrücken, Kreisfreie Stadt",2020,68386
+DEB3B:Alzey-Worms,2017,256394
+DEB3B:Alzey-Worms,2018,257038
+DEB3B:Alzey-Worms,2019,258488
+DEB3B:Alzey-Worms,2020,259374
+DEB3C:Bad Dürkheim,2017,265920
+DEB3C:Bad Dürkheim,2018,265478
+DEB3C:Bad Dürkheim,2019,265320
+DEB3C:Bad Dürkheim,2020,265342
+DEB3D:Donnersbergkreis,2017,150406
+DEB3D:Donnersbergkreis,2018,150204
+DEB3D:Donnersbergkreis,2019,150202
+DEB3D:Donnersbergkreis,2020,150650
+DEB3E:Germersheim,2017,256410
+DEB3E:Germersheim,2018,256954
+DEB3E:Germersheim,2019,258150
+DEB3E:Germersheim,2020,258026
+"DEB3F:Kaiserslautern, Landkreis",2017,211008
+"DEB3F:Kaiserslautern, Landkreis",2018,211298
+"DEB3F:Kaiserslautern, Landkreis",2019,212114
+"DEB3F:Kaiserslautern, Landkreis",2020,211958
+DEB3G:Kusel,2017,141798
+DEB3G:Kusel,2018,141528
+DEB3G:Kusel,2019,141052
+DEB3G:Kusel,2020,140438
+DEB3H:Südliche Weinstraße,2017,221770
+DEB3H:Südliche Weinstraße,2018,221244
+DEB3H:Südliche Weinstraße,2019,220712
+DEB3H:Südliche Weinstraße,2020,221042
+DEB3I:Rhein-Pfalz-Kreis,2017,306086
+DEB3I:Rhein-Pfalz-Kreis,2018,307258
+DEB3I:Rhein-Pfalz-Kreis,2019,308402
+DEB3I:Rhein-Pfalz-Kreis,2020,309218
+DEB3J:Mainz-Bingen,2017,418368
+DEB3J:Mainz-Bingen,2018,419570
+DEB3J:Mainz-Bingen,2019,421778
+DEB3J:Mainz-Bingen,2020,422834
+DEB3K:Südwestpfalz,2017,191914
+DEB3K:Südwestpfalz,2018,190948
+DEB3K:Südwestpfalz,2019,190226
+DEB3K:Südwestpfalz,2020,189662
+DEB:Rheinland-Pfalz,2017,8132106
+DEB:Rheinland-Pfalz,2018,8147358
+DEB:Rheinland-Pfalz,2019,8169688
+DEB:Rheinland-Pfalz,2020,8187806
+DEC01:Regionalverband Saarbrücken,2017,659186
+DEC01:Regionalverband Saarbrücken,2018,660300
+DEC01:Regionalverband Saarbrücken,2019,659416
+DEC01:Regionalverband Saarbrücken,2020,657428
+DEC02:Merzig-Wadern,2017,207816
+DEC02:Merzig-Wadern,2018,207312
+DEC02:Merzig-Wadern,2019,206732
+DEC02:Merzig-Wadern,2020,206486
+DEC03:Neunkirchen,2017,267968
+DEC03:Neunkirchen,2018,266594
+DEC03:Neunkirchen,2019,264412
+DEC03:Neunkirchen,2020,262816
+DEC04:Saarlouis,2017,393218
+DEC04:Saarlouis,2018,391630
+DEC04:Saarlouis,2019,390402
+DEC04:Saarlouis,2020,388638
+DEC05:Saarpfalz-Kreis,2017,288200
+DEC05:Saarpfalz-Kreis,2018,286804
+DEC05:Saarpfalz-Kreis,2019,285262
+DEC05:Saarpfalz-Kreis,2020,284392
+DEC06:St. Wendel,2017,176914
+DEC06:St. Wendel,2018,175734
+DEC06:St. Wendel,2019,174794
+DEC06:St. Wendel,2020,174014
+DEC0:Saarland,2017,1993302
+DEC0:Saarland,2018,1988374
+DEC0:Saarland,2019,1981018
+DEC0:Saarland,2020,1973774
+DEC:Saarland,2017,1993302
+DEC:Saarland,2018,1988374
+DEC:Saarland,2019,1981018
+DEC:Saarland,2020,1973774
+"DED21:Dresden, Kreisfreie Stadt",2017,1094344
+"DED21:Dresden, Kreisfreie Stadt",2018,1102144
+"DED21:Dresden, Kreisfreie Stadt",2019,1109298
+"DED21:Dresden, Kreisfreie Stadt",2020,1113560
+DED2:Dresden,2017,3200310
+DED2:Dresden,2018,3197146
+DED2:Dresden,2019,3196398
+DED2:Dresden,2020,3193132
+DED2C:Bautzen,2017,609382
+DED2C:Bautzen,2018,605268
+DED2C:Bautzen,2019,601760
+DED2C:Bautzen,2020,599516
+DED2D:Görlitz,2017,516674
+DED2D:Görlitz,2018,513174
+DED2D:Görlitz,2019,509788
+DED2D:Görlitz,2020,505450
+DED2E:Meißen,2017,487778
+DED2E:Meißen,2018,485724
+DED2E:Meißen,2019,484330
+DED2E:Meißen,2020,483434
+DED2F:Sächsische Schweiz-Osterzgebirge,2017,492132
+DED2F:Sächsische Schweiz-Osterzgebirge,2018,490836
+DED2F:Sächsische Schweiz-Osterzgebirge,2019,491222
+DED2F:Sächsische Schweiz-Osterzgebirge,2020,491172
+"DED41:Chemnitz, Kreisfreie Stadt",2017,492706
+"DED41:Chemnitz, Kreisfreie Stadt",2018,493710
+"DED41:Chemnitz, Kreisfreie Stadt",2019,494474
+"DED41:Chemnitz, Kreisfreie Stadt",2020,492668
+DED42:Erzgebirgskreis,2017,688272
+DED42:Erzgebirgskreis,2018,680746
+DED42:Erzgebirgskreis,2019,675392
+DED42:Erzgebirgskreis,2020,669896
+DED43:Mittelsachsen,2017,621010
+DED43:Mittelsachsen,2018,616306
+DED43:Mittelsachsen,2019,612370
+DED43:Mittelsachsen,2020,608198
+DED44:Vogtlandkreis,2017,462102
+DED44:Vogtlandkreis,2018,459168
+DED44:Vogtlandkreis,2019,455592
+DED44:Vogtlandkreis,2020,451994
+DED45:Zwickau,2017,644198
+DED45:Zwickau,2018,639976
+DED45:Zwickau,2019,635062
+DED45:Zwickau,2020,630004
+DED4:Chemnitz,2017,2908288
+DED4:Chemnitz,2018,2889906
+DED4:Chemnitz,2019,2872890
+DED4:Chemnitz,2020,2852760
+"DED51:Leipzig, Kreisfreie Stadt",2017,1142176
+"DED51:Leipzig, Kreisfreie Stadt",2018,1163960
+"DED51:Leipzig, Kreisfreie Stadt",2019,1175714
+"DED51:Leipzig, Kreisfreie Stadt",2020,1186290
+DED52:Leipzig,2017,516666
+DED52:Leipzig,2018,516016
+DED52:Leipzig,2019,515526
+DED52:Leipzig,2020,516278
+DED53:Nordsachsen,2017,396126
+DED53:Nordsachsen,2018,395588
+DED53:Nordsachsen,2019,395346
+DED53:Nordsachsen,2020,395482
+DED5:Leipzig,2017,2054968
+DED5:Leipzig,2018,2075564
+DED5:Leipzig,2019,2086586
+DED5:Leipzig,2020,2098050
+DED:Sachsen,2017,8163566
+DED:Sachsen,2018,8162616
+DED:Sachsen,2019,8155874
+DED:Sachsen,2020,8143942
+"DEE01:Dessau-Roßlau, Kreisfreie Stadt",2017,165010
+"DEE01:Dessau-Roßlau, Kreisfreie Stadt",2018,164222
+"DEE01:Dessau-Roßlau, Kreisfreie Stadt",2019,162474
+"DEE01:Dessau-Roßlau, Kreisfreie Stadt",2020,160206
+"DEE02:Halle (Saale), Kreisfreie Stadt",2017,476010
+"DEE02:Halle (Saale), Kreisfreie Stadt",2018,478346
+"DEE02:Halle (Saale), Kreisfreie Stadt",2019,478514
+"DEE02:Halle (Saale), Kreisfreie Stadt",2020,477524
+"DEE03:Magdeburg, Kreisfreie Stadt",2017,476272
+"DEE03:Magdeburg, Kreisfreie Stadt",2018,476956
+"DEE03:Magdeburg, Kreisfreie Stadt",2019,477394
+"DEE03:Magdeburg, Kreisfreie Stadt",2020,475130
+DEE04:Altmarkkreis Salzwedel,2017,170472
+DEE04:Altmarkkreis Salzwedel,2018,168914
+DEE04:Altmarkkreis Salzwedel,2019,167530
+DEE04:Altmarkkreis Salzwedel,2020,166346
+DEE05:Anhalt-Bitterfeld,2017,326200
+DEE05:Anhalt-Bitterfeld,2018,322528
+DEE05:Anhalt-Bitterfeld,2019,319708
+DEE05:Anhalt-Bitterfeld,2020,316972
+DEE06:Jerichower Land,2017,182690
+DEE06:Jerichower Land,2018,180930
+DEE06:Jerichower Land,2019,179856
+DEE06:Jerichower Land,2020,179178
+DEE07:Börde,2017,345918
+DEE07:Börde,2018,345238
+DEE07:Börde,2019,343468
+DEE07:Börde,2020,341846
+DEE08:Burgenlandkreis,2017,366348
+DEE08:Burgenlandkreis,2018,363936
+DEE08:Burgenlandkreis,2019,360380
+DEE08:Burgenlandkreis,2020,357692
+DEE09:Harz,2017,439286
+DEE09:Harz,2018,432598
+DEE09:Harz,2019,428892
+DEE09:Harz,2020,426620
+DEE0:Sachsen-Anhalt,2017,4472504
+DEE0:Sachsen-Anhalt,2018,4446162
+DEE0:Sachsen-Anhalt,2019,4416642
+DEE0:Sachsen-Anhalt,2020,4389564
+DEE0A:Mansfeld-Südharz,2017,279562
+DEE0A:Mansfeld-Südharz,2018,276026
+DEE0A:Mansfeld-Südharz,2019,272498
+DEE0A:Mansfeld-Südharz,2020,269884
+DEE0B:Saalekreis,2017,371902
+DEE0B:Saalekreis,2018,370988
+DEE0B:Saalekreis,2019,369164
+DEE0B:Saalekreis,2020,367630
+DEE0C:Salzlandkreis,2017,389150
+DEE0C:Salzlandkreis,2018,385478
+DEE0C:Salzlandkreis,2019,381120
+DEE0C:Salzlandkreis,2020,378250
+DEE0D:Stendal,2017,228786
+DEE0D:Stendal,2018,226372
+DEE0D:Stendal,2019,223964
+DEE0D:Stendal,2020,222380
+DEE0E:Wittenberg,2017,254898
+DEE0E:Wittenberg,2018,253630
+DEE0E:Wittenberg,2019,251680
+DEE0E:Wittenberg,2020,249906
+DEE:Sachsen-Anhalt,2017,4472504
+DEE:Sachsen-Anhalt,2018,4446162
+DEE:Sachsen-Anhalt,2019,4416642
+DEE:Sachsen-Anhalt,2020,4389564
+"DEF01:Flensburg, Kreisfreie Stadt",2017,174864
+"DEF01:Flensburg, Kreisfreie Stadt",2018,177038
+"DEF01:Flensburg, Kreisfreie Stadt",2019,179008
+"DEF01:Flensburg, Kreisfreie Stadt",2020,180328
+"DEF02:Kiel, Kreisfreie Stadt",2017,494882
+"DEF02:Kiel, Kreisfreie Stadt",2018,495886
+"DEF02:Kiel, Kreisfreie Stadt",2019,495096
+"DEF02:Kiel, Kreisfreie Stadt",2020,493588
+"DEF03:Lübeck, Kreisfreie Stadt",2017,433424
+"DEF03:Lübeck, Kreisfreie Stadt",2018,432636
+"DEF03:Lübeck, Kreisfreie Stadt",2019,434396
+"DEF03:Lübeck, Kreisfreie Stadt",2020,433060
+"DEF04:Neumünster, Kreisfreie Stadt",2017,159360
+"DEF04:Neumünster, Kreisfreie Stadt",2018,158670
+"DEF04:Neumünster, Kreisfreie Stadt",2019,158974
+"DEF04:Neumünster, Kreisfreie Stadt",2020,160392
+DEF05:Dithmarschen,2017,267120
+DEF05:Dithmarschen,2018,266894
+DEF05:Dithmarschen,2019,266420
+DEF05:Dithmarschen,2020,266386
+DEF06:Herzogtum Lauenburg,2017,390126
+DEF06:Herzogtum Lauenburg,2018,392148
+DEF06:Herzogtum Lauenburg,2019,394528
+DEF06:Herzogtum Lauenburg,2020,396038
+DEF07:Nordfriesland,2017,329852
+DEF07:Nordfriesland,2018,330924
+DEF07:Nordfriesland,2019,331014
+DEF07:Nordfriesland,2020,331902
+DEF08:Ostholstein,2017,401626
+DEF08:Ostholstein,2018,401168
+DEF08:Ostholstein,2019,401162
+DEF08:Ostholstein,2020,401078
+DEF09:Pinneberg,2017,621306
+DEF09:Pinneberg,2018,625324
+DEF09:Pinneberg,2019,628782
+DEF09:Pinneberg,2020,632206
+DEF0:Schleswig-Holstein,2017,5763852
+DEF0:Schleswig-Holstein,2018,5779642
+DEF0:Schleswig-Holstein,2019,5793424
+DEF0:Schleswig-Holstein,2020,5807546
+DEF0A:Plön,2017,257406
+DEF0A:Plön,2018,257684
+DEF0A:Plön,2019,257294
+DEF0A:Plön,2020,257372
+DEF0B:Rendsburg-Eckernförde,2017,544674
+DEF0B:Rendsburg-Eckernförde,2018,546044
+DEF0B:Rendsburg-Eckernförde,2019,545550
+DEF0B:Rendsburg-Eckernförde,2020,548196
+DEF0C:Schleswig-Flensburg,2017,397370
+DEF0C:Schleswig-Flensburg,2018,399006
+DEF0C:Schleswig-Flensburg,2019,400050
+DEF0C:Schleswig-Flensburg,2020,402312
+DEF0D:Segeberg,2017,544470
+DEF0D:Segeberg,2018,548050
+DEF0D:Segeberg,2019,552064
+DEF0D:Segeberg,2020,554350
+DEF0E:Steinburg,2017,263750
+DEF0E:Steinburg,2018,263226
+DEF0E:Steinburg,2019,262694
+DEF0E:Steinburg,2020,262026
+DEF0F:Stormarn,2017,483622
+DEF0F:Stormarn,2018,484944
+DEF0F:Stormarn,2019,486392
+DEF0F:Stormarn,2020,488312
+DEF:Schleswig-Holstein,2017,5763852
+DEF:Schleswig-Holstein,2018,5779642
+DEF:Schleswig-Holstein,2019,5793424
+DEF:Schleswig-Holstein,2020,5807546
+"DEG01:Erfurt, Kreisfreie Stadt",2017,422226
+"DEG01:Erfurt, Kreisfreie Stadt",2018,425976
+"DEG01:Erfurt, Kreisfreie Stadt",2019,427398
+"DEG01:Erfurt, Kreisfreie Stadt",2020,427962
+"DEG02:Gera, Kreisfreie Stadt",2017,189500
+"DEG02:Gera, Kreisfreie Stadt",2018,189718
+"DEG02:Gera, Kreisfreie Stadt",2019,188304
+"DEG02:Gera, Kreisfreie Stadt",2020,186250
+"DEG03:Jena, Kreisfreie Stadt",2017,220642
+"DEG03:Jena, Kreisfreie Stadt",2018,222198
+"DEG03:Jena, Kreisfreie Stadt",2019,222814
+"DEG03:Jena, Kreisfreie Stadt",2020,222686
+"DEG04:Suhl, Kreisfreie Stadt (NUTS 2021)",2017,71216
+"DEG04:Suhl, Kreisfreie Stadt (NUTS 2021)",2018,70332
+"DEG04:Suhl, Kreisfreie Stadt (NUTS 2021)",2019,69670
+"DEG04:Suhl, Kreisfreie Stadt (NUTS 2021)",2020,73578
+"DEG05:Weimar, Kreisfreie Stadt",2017,128710
+"DEG05:Weimar, Kreisfreie Stadt",2018,128852
+"DEG05:Weimar, Kreisfreie Stadt",2019,130180
+"DEG05:Weimar, Kreisfreie Stadt",2020,130456
+DEG06:Eichsfeld,2017,202066
+DEG06:Eichsfeld,2018,201290
+DEG06:Eichsfeld,2019,200760
+DEG06:Eichsfeld,2020,200012
+DEG07:Nordhausen,2017,170196
+DEG07:Nordhausen,2018,169394
+DEG07:Nordhausen,2019,167644
+DEG07:Nordhausen,2020,166832
+DEG09:Unstrut-Hainich-Kreis,2017,207896
+DEG09:Unstrut-Hainich-Kreis,2018,207008
+DEG09:Unstrut-Hainich-Kreis,2019,205824
+DEG09:Unstrut-Hainich-Kreis,2020,204464
+DEG0:Thüringen,2017,4316256
+DEG0:Thüringen,2018,4302410
+DEG0:Thüringen,2019,4286290
+DEG0:Thüringen,2020,4266756
+DEG0A:Kyffhäuserkreis,2017,153370
+DEG0A:Kyffhäuserkreis,2018,151636
+DEG0A:Kyffhäuserkreis,2019,150018
+DEG0A:Kyffhäuserkreis,2020,148424
+DEG0B:Schmalkalden-Meiningen (NUTS 2021),2017,247012
+DEG0B:Schmalkalden-Meiningen (NUTS 2021),2018,245904
+DEG0B:Schmalkalden-Meiningen (NUTS 2021),2019,244694
+DEG0B:Schmalkalden-Meiningen (NUTS 2021),2020,249832
+DEG0C:Gotha,2017,270860
+DEG0C:Gotha,2018,271042
+DEG0C:Gotha,2019,270904
+DEG0C:Gotha,2020,269816
+DEG0D:Sömmerda,2017,140236
+DEG0D:Sömmerda,2018,140054
+DEG0D:Sömmerda,2019,139310
+DEG0D:Sömmerda,2020,138854
+DEG0E:Hildburghausen,2017,128660
+DEG0E:Hildburghausen,2018,127846
+DEG0E:Hildburghausen,2019,127106
+DEG0E:Hildburghausen,2020,126394
+DEG0F:Ilm-Kreis (NUTS 2021),2017,218334
+DEG0F:Ilm-Kreis (NUTS 2021),2018,217660
+DEG0F:Ilm-Kreis (NUTS 2021),2019,217484
+DEG0F:Ilm-Kreis (NUTS 2021),2020,212498
+DEG0G:Weimarer Land,2017,164632
+DEG0G:Weimarer Land,2018,164262
+DEG0G:Weimarer Land,2019,163894
+DEG0G:Weimarer Land,2020,164312
+DEG0H:Sonneberg (NUTS 2021),2017,113014
+DEG0H:Sonneberg (NUTS 2021),2018,112722
+DEG0H:Sonneberg (NUTS 2021),2019,112392
+DEG0H:Sonneberg (NUTS 2021),2020,115434
+DEG0I:Saalfeld-Rudolstadt (NUTS 2021),2017,216630
+DEG0I:Saalfeld-Rudolstadt (NUTS 2021),2018,214736
+DEG0I:Saalfeld-Rudolstadt (NUTS 2021),2019,212712
+DEG0I:Saalfeld-Rudolstadt (NUTS 2021),2020,206398
+DEG0J:Saale-Holzland-Kreis,2017,169050
+DEG0J:Saale-Holzland-Kreis,2018,165980
+DEG0J:Saale-Holzland-Kreis,2019,166102
+DEG0J:Saale-Holzland-Kreis,2020,165900
+DEG0K:Saale-Orla-Kreis,2017,164724
+DEG0K:Saale-Orla-Kreis,2018,163002
+DEG0K:Saale-Orla-Kreis,2019,161736
+DEG0K:Saale-Orla-Kreis,2020,160624
+DEG0L:Greiz,2017,199434
+DEG0L:Greiz,2018,198550
+DEG0L:Greiz,2019,196318
+DEG0L:Greiz,2020,194796
+DEG0M:Altenburger Land,2017,183214
+DEG0M:Altenburger Land,2018,181300
+DEG0M:Altenburger Land,2019,180236
+DEG0M:Altenburger Land,2020,178786
+"DEG0N:Eisenach, Kreisfreie Stadt (NUTS 2021)",2017,85176
+"DEG0N:Eisenach, Kreisfreie Stadt (NUTS 2021)",2018,85420
+"DEG0N:Eisenach, Kreisfreie Stadt (NUTS 2021)",2019,84740
+"DEG0N:Eisenach, Kreisfreie Stadt (NUTS 2021)",2020,84500
+DEG0P:Wartburgkreis (NUTS 2021),2017,249458
+DEG0P:Wartburgkreis (NUTS 2021),2018,247528
+DEG0P:Wartburgkreis (NUTS 2021),2019,246050
+DEG0P:Wartburgkreis (NUTS 2021),2020,237948
+DEG:Thüringen,2017,4316256
+DEG:Thüringen,2018,4302410
+DEG:Thüringen,2019,4286290
+DEG:Thüringen,2020,4266756

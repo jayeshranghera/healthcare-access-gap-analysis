@@ -1,0 +1,36 @@
+# Healthcare Access Gap Analysis - Requirements
+# Python 3.9+
+
+# CORE DATA ANALYSIS
+pandas>=2.0.0,<3.0.0
+numpy>=1.24.0,<2.0.0
+
+# VISUALIZATION
+matplotlib>=3.7.0,<4.0.0
+seaborn>=0.12.0,<1.0.0
+
+# JUPYTER NOTEBOOK
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.20.0
+
+
+# UTILITIES
+pyyaml>=6.0
+
+
+#  Automation
+nbconvert>=7.0.0 
+
+# ============================================
+# NOTES
+# ============================================
+# To install all dependencies:
+#   pip install -r requirements.txt
+#
+# To create virtual environment:
+#   python -m venv venv
+#   source venv/bin/activate  (Linux/Mac)
+#   venv\Scripts\activate     (Windows)
+#   pip install -r requirements.txt
+
